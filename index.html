@@ -418,17 +418,60 @@
           </div>
         </div>
 
-        <!-- Card 5: Projected Ticket Sales & Gross Revenue -->
+        <!-- Card 5: Est. Total Ad Impressions & Cost Efficiency -->
         <div class="festival-card rounded-2xl p-5 border-t-4 border-t-emerald-600 flex flex-col justify-between bg-gradient-to-b from-emerald-50/60 to-[#FFFDF8]">
           <div>
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Projected Ticket Sales</span>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Est. Total Ad Impressions</span>
             <div class="font-display text-2xl font-extrabold text-[#180912] mt-2">
-              <span id="kpiTickets">58 – 175</span> <span class="text-sm font-bold text-slate-600">tix</span>
+              <span id="kpiImpressions">1,12,000 – 1,92,000+</span>
             </div>
           </div>
-          <div class="mt-3 pt-2.5 border-t border-slate-200/80 text-[11px] space-y-0.5 text-slate-700">
-            <div>Est. Gross: <strong id="kpiGrossRev" class="text-emerald-700">₹72.5K – ₹2.19L</strong></div>
-            <div>Break-even: <strong id="kpiBreakEven" class="text-[#8B0A3D]">14 tickets</strong> (@ ~₹1,250 avg)</div>
+          <div class="mt-3 pt-3 border-t border-slate-200/80 text-xs text-slate-700">
+            <strong id="kpiCostPerVisit" class="text-emerald-700">Avg ~₹8 – ₹15</strong> per BookMyShow visit
+          </div>
+        </div>
+      </div>
+
+      <!-- Value Strip: How Meta Ads Drive the Majority of Ticket Conversions -->
+      <div class="plum-panel rounded-2xl p-5 sm:p-6 text-white space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#FFD600]">
+            Why Paid Ads Power Majority Ticket Velocity
+          </span>
+          <span class="text-[11px] font-semibold text-pink-200/80">
+            Active Demand Generation Across Nashik
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4 space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-xs flex items-center justify-center">01</span>
+              <h3 class="font-display font-extrabold text-sm text-white">Active Discovery in Nashik</h3>
+            </div>
+            <p class="text-xs text-pink-100/85 leading-relaxed">
+              Puts Pranav, Pratyush, Shreya &amp; Marathi Kapil directly into Nashik Reels feeds—creating instant demand instead of waiting for passive BookMyShow searches.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4 space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-xs flex items-center justify-center">02</span>
+              <h3 class="font-display font-extrabold text-sm text-white">Multi-Touch Group FOMO</h3>
+            </div>
+            <p class="text-xs text-pink-100/85 leading-relaxed">
+              3x–5x repeat visibility across active days turns casual scrollers into high-value group bookings (Silver &amp; Gold Group of 5 passes).
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4 space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-xs flex items-center justify-center">03</span>
+              <h3 class="font-display font-extrabold text-sm text-white">Direct Checkout Velocity</h3>
+            </div>
+            <p class="text-xs text-pink-100/85 leading-relaxed">
+              Sends warm, pre-sold comedy fans straight to the BookMyShow &amp; Fizmaa booking pages—capturing the bulk of pre-event ticket momentum before the final 72-hour BMS push.
+            </p>
           </div>
         </div>
       </div>
@@ -525,12 +568,12 @@
               <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-white/15 text-amber-200">Starter</span>
             </div>
 
-            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+            <div class="relative aspect-video bg-[#180912] flex items-center justify-center overflow-hidden group">
               <img
                 id="proof-img-500"
                 src="screenshots/budget-500.png"
                 alt="Meta Ads Manager Screenshot for ₹500 Daily Budget"
-                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                class="w-full h-full object-contain cursor-zoom-in transition duration-300 group-hover:scale-[1.01]"
                 onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹500 / Day Setup')"
                 onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-500').classList.remove('hidden');"
               />
@@ -566,12 +609,12 @@
               <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-400/20 text-amber-300">Balanced</span>
             </div>
 
-            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+            <div class="relative aspect-video bg-[#180912] flex items-center justify-center overflow-hidden group">
               <img
                 id="proof-img-750"
                 src="screenshots/budget-750.png"
                 alt="Meta Ads Manager Screenshot for ₹750 Daily Budget"
-                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                class="w-full h-full object-contain cursor-zoom-in transition duration-300 group-hover:scale-[1.01]"
                 onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹750 / Day Setup')"
                 onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-750').classList.remove('hidden');"
               />
@@ -607,12 +650,12 @@
               <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-[#FFD600] text-[#180912]">Recommended</span>
             </div>
 
-            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+            <div class="relative aspect-video bg-[#180912] flex items-center justify-center overflow-hidden group">
               <img
                 id="proof-img-1000"
                 src="screenshots/budget-1000.png"
                 alt="Meta Ads Manager Screenshot for ₹1,000 Daily Budget"
-                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                class="w-full h-full object-contain cursor-zoom-in transition duration-300 group-hover:scale-[1.01]"
                 onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹1,000 / Day Setup')"
                 onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-1000').classList.remove('hidden');"
               />
@@ -791,14 +834,9 @@
       const lpvLow = Math.round(baseSpend / 15.0);
       const lpvHigh = Math.round(baseSpend / 8.0);
 
-      // Projected Ticket Sales (~5.2% to 8.3% LPV conversion; blended ticket ~₹1,250)
-      const ticketsLow = Math.max(6, Math.round(lpvLow * 0.052));
-      const ticketsHigh = Math.max(15, Math.round(lpvHigh * 0.083));
-
-      const blendedTicket = 1250;
-      const grossRevLow = ticketsLow * blendedTicket;
-      const grossRevHigh = ticketsHigh * blendedTicket;
-      const breakEvenTickets = Math.max(1, Math.ceil(totalPayable / blendedTicket));
+      // Total High-Frequency Ad Impressions across Nashik (~₹90 - ₹150 CPM)
+      const impressionsLow = Math.round((baseSpend / 150) * 1000);
+      const impressionsHigh = Math.round((baseSpend / 88) * 1000);
 
       return {
         schedule,
@@ -813,11 +851,8 @@
         cumulativeReachSeries,
         lpvLow,
         lpvHigh,
-        ticketsLow,
-        ticketsHigh,
-        grossRevLow,
-        grossRevHigh,
-        breakEvenTickets
+        impressionsLow,
+        impressionsHigh
       };
     }
 
@@ -860,9 +895,8 @@
 
       document.getElementById('kpiLpv').textContent = `${formatINR(m.lpvLow)} – ${formatINR(m.lpvHigh)}`;
 
-      document.getElementById('kpiTickets').textContent = `${m.ticketsLow} – ${m.ticketsHigh}`;
-      document.getElementById('kpiGrossRev').textContent = `${formatCompactINR(m.grossRevLow)} – ${formatCompactINR(m.grossRevHigh)}`;
-      document.getElementById('kpiBreakEven').textContent = `${m.breakEvenTickets} tickets`;
+      document.getElementById('kpiImpressions').textContent = `${formatINR(m.impressionsLow)} – ${formatINR(m.impressionsHigh)}+`;
+      document.getElementById('kpiCostPerVisit').textContent = 'Avg ~₹8 – ₹15';
 
       // Update Phase Tags dynamically
       const p1End = Math.min(m.totalDays, 4);
@@ -1123,8 +1157,8 @@
         `• + 18% Meta GST: *₹${formatINR(m.gstAmount)}*`,
         `• Total Payable: *₹${formatINR(m.totalPayable)}*`,
         `• Est. Unique Nashik Reach: *${formatINR(m.uniqueReachLow)} – ${formatINR(m.uniqueReachHigh)}*`,
-        `• Est. BookMyShow Page Visits: *${formatINR(m.lpvLow)} – ${formatINR(m.lpvHigh)}*`,
-        `• Projected Ticket Sales: *${m.ticketsLow} – ${m.ticketsHigh} tickets* (~${formatCompactINR(m.grossRevLow)} – ${formatCompactINR(m.grossRevHigh)} gross)`,
+        `• Est. Total Ad Impressions: *${formatINR(m.impressionsLow)} – ${formatINR(m.impressionsHigh)}+*`,
+        `• Est. BookMyShow Page Visits: *${formatINR(m.lpvLow)} – ${formatINR(m.lpvHigh)}* (Avg ~₹8 – ₹15/visit)`,
         `_Prepared by Padmasambhav Digital_`
       ].join('\n');
 
