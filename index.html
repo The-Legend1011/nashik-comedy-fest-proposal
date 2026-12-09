@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGOG.live × Nashik Comedy Fest 2026 • Paid Media &amp; Scaling Proposal | Padmasambhav Digital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            fest: {
+              crimson: '#8B0A3D',
+              magenta: '#C8104E',
+              plum: '#1E0A16',
+              ink: '#180912',
+              gold: '#FFD600',
+              amber: '#FFC107',
+              cream: '#FFFDF8',
+              blush: '#FFF5F8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FFF7FA;
+      color: #180912;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Festival stage gradient matching the Nashik Comedy Fest poster theme */
+    .festival-hero-bg {
+      background:
+        radial-gradient(circle at 12% 15%, rgba(255, 214, 0, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 88% 20%, rgba(255, 193, 7, 0.18) 0%, transparent 40%),
+        linear-gradient(135deg, #6E0630 0%, #8B0A3D 45%, #C8104E 100%);
+    }
+
+    .festival-card {
+      background: #FFFDF8;
+      border: 1px solid rgba(139, 10, 61, 0.14);
+      box-shadow: 0 12px 32px -12px rgba(139, 10, 61, 0.12);
+    }
+
+    .plum-panel {
+      background: linear-gradient(160deg, #1E0A16 0%, #2D0E20 100%);
+      border: 1px solid rgba(255, 214, 0, 0.22);
+    }
+
+    .tier-active {
+      background: linear-gradient(135deg, #FFD600 0%, #FFC107 100%) !important;
+      color: #180912 !important;
+      border-color: #180912 !important;
+      box-shadow: 0 14px 28px -10px rgba(200, 16, 78, 0.38);
+      transform: translateY(-2px);
+    }
+
+    /* Custom range slider for mobile & desktop touch */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: #F3D4E0;
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD600, #FFC107);
+      cursor: pointer;
+      border: 3px solid #8B0A3D;
+      box-shadow: 0 4px 12px rgba(139, 10, 61, 0.35);
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover,
+    input[type="range"]::-webkit-slider-thumb:active {
+      transform: scale(1.12);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD600, #FFC107);
+      cursor: pointer;
+      border: 3px solid #8B0A3D;
+      box-shadow: 0 4px 12px rgba(139, 10, 61, 0.35);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#FFD600] selection:text-[#180912]">
+
+  <!-- Sticky Co-Branded Top Header -->
+  <header class="sticky top-0 z-40 bg-[#1E0A16]/95 backdrop-blur-md border-b border-pink-900/50 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="px-2.5 py-1.5 rounded-xl bg-gradient-to-br from-[#FFD600] to-[#FFC107] text-[#180912] font-display font-extrabold text-xs sm:text-sm tracking-tight shadow">
+          AGOG.live
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-white block leading-tight">
+            AGOG.live × Nashik Comedy Fest 2026
+          </span>
+          <span class="text-[11px] text-pink-200/80 block">
+            Sat, 26 Dec 2026 • Gurudakshina Auditorium, Nashik
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="#screenshots" class="hidden md:inline-flex items-center gap-1.5 text-xs font-semibold text-amber-300 hover:text-white transition px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
+          Ads Manager Proofs
+        </a>
+        <div class="text-right">
+          <span class="text-[10px] uppercase tracking-wider text-pink-300/80 block">Prepared by</span>
+          <a href="https://the-legend1011.github.io/padmasambhavk.github.io/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#FFD600] hover:underline">
+            Padmasambhav Digital ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-20 space-y-10">
+
+    <!-- 1. Festival Hero & Event Lineup Context Strip -->
+    <section class="festival-hero-bg rounded-3xl p-6 sm:p-10 text-white shadow-2xl relative overflow-hidden">
+      <div class="relative z-10 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFD600] text-[#180912] text-xs font-extrabold tracking-wide shadow">
+            <span>★</span>
+            <span>PAID MEDIA ESTIMATE &amp; POST-LEARNING SCALING PLAN</span>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-black/30 border border-white/15 text-amber-200">
+            Powered by TGH • Ticketed on BookMyShow &amp; Fizmaa
+          </span>
+        </div>
+
+        <div class="max-w-3xl space-y-3">
+          <h1 class="font-display text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.14]">
+            Nashik Comedy Fest 2026: <span class="text-[#FFD600]">Reach, Pacing &amp; Budget Planner</span>
+          </h1>
+          <p class="text-sm sm:text-base text-pink-100/95 leading-relaxed">
+            Interactive Meta Ads forecast tailored for Nashik’s 18–38 stand-up comedy audience. Adjust the launch date, 72-hour BookMyShow handoff date, and daily budget tier below to inspect transparent spend (with 18% GST), post-learning scale-up, and projected ticket velocity.
+          </p>
+        </div>
+
+        <!-- Festival & Lineup Context Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+          <div class="rounded-2xl bg-black/25 backdrop-blur-sm border border-white/15 p-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Show Schedule</span>
+            <strong class="text-xs sm:text-sm font-bold text-white block mt-0.5">Sat, 26 Dec 2026</strong>
+            <span class="text-[11px] text-pink-100/80">Gates Open 3:30 PM • Show 5:00 PM</span>
+          </div>
+
+          <div class="rounded-2xl bg-black/25 backdrop-blur-sm border border-white/15 p-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Venue &amp; Capacity</span>
+            <strong class="text-xs sm:text-sm font-bold text-white block mt-0.5">Gurudakshina Auditorium</strong>
+            <span class="text-[11px] text-pink-100/80">College Rd, Nashik • 660 Seats</span>
+          </div>
+
+          <div class="rounded-2xl bg-black/25 backdrop-blur-sm border border-white/15 p-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Verified Meta Audience</span>
+            <strong class="text-xs sm:text-sm font-bold text-white block mt-0.5">2,18,300 – 2,56,900</strong>
+            <span class="text-[11px] text-pink-100/80">Nashik + 17 km • Age 18–38</span>
+          </div>
+
+          <div class="rounded-2xl bg-black/25 backdrop-blur-sm border border-white/15 p-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">13-Comic Lineup</span>
+            <strong class="text-xs sm:text-sm font-bold text-white block mt-0.5">Pranav • Pratyush • Shreya</strong>
+            <span class="text-[11px] text-pink-100/80">+ Marathi Kapil &amp; 9 More Comics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Controls: Launch Date, End Date Handoff, Budget Tier & Scaling Strategy -->
+    <section id="planner" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#C8104E]">Step 01 • Configure Campaign Window &amp; Budget</span>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-[#180912] mt-0.5">
+            Interactive Budget &amp; Post-Learning Scale Simulator
+          </h2>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#FFD600] text-[#180912] text-xs font-extrabold self-start sm:self-auto shadow-sm">
+          <span>Active Ad Run:</span>
+          <span id="activeWindowPill">14 Days (10 Dec – 23 Dec)</span>
+        </div>
+      </div>
+
+      <!-- Date Controls Row: Launch Date + End Date Toggle -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Control 1: Launch Date Selector -->
+        <div class="lg:col-span-5 festival-card rounded-2xl p-5 flex flex-col justify-between space-y-3">
+          <div>
+            <label for="launchDateSelect" class="text-xs font-extrabold uppercase tracking-wider text-[#8B0A3D] block">
+              1. Campaign Launch Date (Day 1)
+            </label>
+            <p class="text-xs text-slate-600 mt-1">
+              Choose when Meta ads go live to recalculate total active days.
+            </p>
+          </div>
+          <select id="launchDateSelect" class="w-full rounded-xl bg-[#FFF5F8] border-2 border-[#8B0A3D]/25 focus:border-[#C8104E] text-[#180912] font-bold text-sm px-3.5 py-2.5 focus:outline-none cursor-pointer">
+            <option value="10" selected>10 Dec 2026 (Day 1 — Tomorrow)</option>
+            <option value="11">11 Dec 2026 (Friday)</option>
+            <option value="12">12 Dec 2026 (Saturday)</option>
+            <option value="13">13 Dec 2026 (Sunday)</option>
+            <option value="14">14 Dec 2026 (Monday)</option>
+            <option value="15">15 Dec 2026 (Tuesday)</option>
+            <option value="16">16 Dec 2026 (Wednesday)</option>
+            <option value="17">17 Dec 2026 (Thursday)</option>
+          </select>
+        </div>
+
+        <!-- Control 2: End Date Toggle (Dec 22 vs Dec 23) -->
+        <div class="lg:col-span-7 festival-card rounded-2xl p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B0A3D]">
+              2. Paid Ads Stop Date (Pre-BookMyShow Takeover)
+            </span>
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-[#8B0A3D]">
+              72-Hr BMS Handoff
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <button type="button" id="end22Btn" data-end="22" class="end-btn text-left p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-[#C8104E]/50 transition cursor-pointer">
+              <div class="text-xs sm:text-sm font-extrabold text-[#180912]">22 Dec 2026</div>
+              <div class="text-[11px] text-slate-600 mt-0.5">4 Days Before Show</div>
+            </button>
+
+            <button type="button" id="end23Btn" data-end="23" class="end-btn text-left p-3 rounded-xl border-2 border-[#180912] bg-[#FFD600] text-[#180912] shadow-sm transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-xs sm:text-sm font-extrabold">23 Dec 2026</span>
+                <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-[#180912] text-[#FFD600]">Recommended</span>
+              </div>
+              <div class="text-[11px] font-medium text-[#180912]/85 mt-0.5">3 Days Before Show</div>
+            </button>
+          </div>
+
+          <p class="text-[11px] text-slate-600 leading-relaxed bg-[#FFF5F8] px-3 py-2 rounded-xl border border-[#8B0A3D]/10">
+            <strong class="text-[#8B0A3D]">Why we pause before Dec 26:</strong> Paid Meta ads stop 72 hours prior to the Dec 26 show so BookMyShow’s own high-intent platform promo push takes over the final 3 days without bidding against our own audience.
+          </p>
+        </div>
+      </div>
+
+      <!-- Control 3: Starting Daily Budget Tier Selector (4 Tiers) -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B0A3D]">
+            3. Select Starting Daily Budget Tier (Days 1–4 Baseline)
+          </span>
+          <span class="text-xs font-semibold text-slate-600 hidden sm:inline">Tap any tier or drag the slider below</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <!-- ₹500 -->
+          <button type="button" data-tier="500" class="tier-btn festival-card text-left rounded-2xl p-4.5 transition-all cursor-pointer">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider opacity-75">Starter</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-black/10">Lean</span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold">₹500 <span class="text-xs font-semibold opacity-75">/ day</span></div>
+            <p id="tierSub500" class="text-[11px] opacity-80 mt-1.5">Steady Nashik presence across 14 active days.</p>
+          </button>
+
+          <!-- ₹750 -->
+          <button type="button" data-tier="750" class="tier-btn festival-card text-left rounded-2xl p-4.5 transition-all cursor-pointer">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider opacity-75">Balanced</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-black/10">Growth</span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold">₹750 <span class="text-xs font-semibold opacity-75">/ day</span></div>
+            <p id="tierSub750" class="text-[11px] opacity-80 mt-1.5">Higher frequency for comedy fans &amp; group buyers.</p>
+          </button>
+
+          <!-- ₹1,000 (Default Active) -->
+          <button type="button" data-tier="1000" class="tier-btn tier-active festival-card text-left rounded-2xl p-4.5 transition-all cursor-pointer">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider">High Impact</span>
+              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-[#180912] text-[#FFD600]">Recommended</span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold">₹1,000 <span class="text-xs font-semibold opacity-80">/ day</span></div>
+            <p id="tierSub1000" class="text-[11px] font-medium mt-1.5">Optimal BookMyShow click velocity &amp; reach.</p>
+          </button>
+
+          <!-- ₹1,200 -->
+          <button type="button" data-tier="1200" class="tier-btn festival-card text-left rounded-2xl p-4.5 transition-all cursor-pointer">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider opacity-75">Aggressive</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#C8104E] text-white">Max Fill</span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold">₹1,200 <span class="text-xs font-semibold opacity-75">/ day</span></div>
+            <p id="tierSub1200" class="text-[11px] opacity-80 mt-1.5">Dominates Nashik Reels ahead of Dec 23 handoff.</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Fine-Tune Slider + Control 4: Scaling Strategy Toggle -->
+      <div class="festival-card rounded-2xl p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Custom Slider -->
+        <div class="lg:col-span-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <label for="budgetSlider" class="text-xs sm:text-sm font-extrabold text-[#180912]">
+              Custom Starting Daily Budget
+            </label>
+            <div class="px-3 py-1 rounded-xl bg-[#180912] text-[#FFD600] font-display font-extrabold text-base">
+              ₹<span id="sliderLabel">1,000</span> / day
+            </div>
+          </div>
+          <input id="budgetSlider" type="range" min="500" max="1500" step="50" value="1000" aria-label="Starting daily budget slider" />
+          <div class="flex justify-between text-[11px] font-semibold text-slate-500">
+            <span>₹500</span>
+            <span>₹750</span>
+            <span>₹1,000</span>
+            <span>₹1,200</span>
+            <span>₹1,500</span>
+          </div>
+        </div>
+
+        <!-- Scaling Strategy Toggle -->
+        <div class="lg:col-span-6 rounded-2xl bg-[#FFF5F8] border border-[#8B0A3D]/20 p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B0A3D]">4. Scaling Strategy</span>
+            <span id="scaleStatusPill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#C8104E] text-white">
+              +30% Post-Learning Active
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-white border border-[#8B0A3D]/15">
+            <button type="button" id="flatModeBtn" class="py-2 px-3 rounded-lg text-xs font-bold text-slate-600 hover:text-[#180912] transition cursor-pointer">
+              Flat Daily Spend
+            </button>
+            <button type="button" id="scaleModeBtn" class="py-2 px-3 rounded-lg text-xs font-extrabold bg-[#FFD600] text-[#180912] shadow-sm transition cursor-pointer">
+              Post-Learning Scale-Up (+30%)
+            </button>
+          </div>
+
+          <p id="scaleModeExplainer" class="text-[11px] text-slate-700 leading-relaxed">
+            Keeps spend steady during <strong>Days 1–4 (Meta Learning Phase)</strong>, then steps up daily spend by <strong>+30% from Day 5 onward</strong> once winning comedian reels stabilize.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5. Transparent Accounting & KPI Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <!-- Card 1: Total Active Ad Days -->
+        <div class="festival-card rounded-2xl p-5 border-t-4 border-t-[#8B0A3D] flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#8B0A3D]">Active Ad Days</span>
+            <div class="font-display text-3xl font-extrabold text-[#180912] mt-2">
+              <span id="kpiActiveDays">14</span> <span class="text-base font-bold text-slate-500">Days</span>
+            </div>
+          </div>
+          <div class="mt-3 pt-3 border-t border-slate-200/80 text-xs text-slate-600">
+            <strong id="kpiDateRangeText" class="text-[#180912]">10 Dec – 23 Dec 2026</strong>
+          </div>
+        </div>
+
+        <!-- Card 2: Base Ad Spend + 18% Meta GST Breakdown -->
+        <div class="plum-panel rounded-2xl p-5 text-white border-t-4 border-t-[#FFD600] flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#FFD600]">Total Payable (Incl. GST)</span>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-2" id="kpiTotalPayable">₹19,942</div>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-white/15 text-[11px] space-y-1 text-pink-100/90">
+            <div class="flex justify-between">
+              <span>Base Ad Spend:</span>
+              <strong id="kpiBaseSpend" class="text-white">₹16,900</strong>
+            </div>
+            <div class="flex justify-between">
+              <span>+ 18% Meta GST:</span>
+              <strong id="kpiGstAmount" class="text-amber-300">₹3,042</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Estimated Unique Nashik Reach -->
+        <div class="festival-card rounded-2xl p-5 border-t-4 border-t-[#C8104E] flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#C8104E]">Est. Unique Nashik Reach</span>
+            <div class="font-display text-2xl font-extrabold text-[#180912] mt-2" id="kpiUniqueReach">78,000 – 1,28,000</div>
+          </div>
+          <div class="mt-3 pt-3 border-t border-slate-200/80 text-xs text-slate-600">
+            Avg <strong id="kpiDailyReach" class="text-[#180912]">7,700 – 13,300</strong> / day
+          </div>
+        </div>
+
+        <!-- Card 4: Estimated Landing Page Views to BookMyShow -->
+        <div class="festival-card rounded-2xl p-5 border-t-4 border-t-amber-500 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-700">Est. BookMyShow Visits</span>
+            <div class="font-display text-2xl font-extrabold text-[#180912] mt-2" id="kpiLpv">1,125 – 2,110</div>
+          </div>
+          <div class="mt-3 pt-3 border-t border-slate-200/80 text-xs text-slate-600">
+            Qualified Landing Page Views
+          </div>
+        </div>
+
+        <!-- Card 5: Projected Ticket Sales & Gross Revenue -->
+        <div class="festival-card rounded-2xl p-5 border-t-4 border-t-emerald-600 flex flex-col justify-between bg-gradient-to-b from-emerald-50/60 to-[#FFFDF8]">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Projected Ticket Sales</span>
+            <div class="font-display text-2xl font-extrabold text-[#180912] mt-2">
+              <span id="kpiTickets">58 – 175</span> <span class="text-sm font-bold text-slate-600">tix</span>
+            </div>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-slate-200/80 text-[11px] space-y-0.5 text-slate-700">
+            <div>Est. Gross: <strong id="kpiGrossRev" class="text-emerald-700">₹72.5K – ₹2.19L</strong></div>
+            <div>Break-even: <strong id="kpiBreakEven" class="text-[#8B0A3D]">14 tickets</strong> (@ ~₹1,250 avg)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Interactive Daily Pacing & Cumulative Reach Chart (Chart.js) -->
+    <section id="pacing" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#C8104E]">Step 02 • Phase-by-Phase Execution</span>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-[#180912] mt-0.5">
+            Daily Spend &amp; Cumulative Reach Curve
+          </h2>
+        </div>
+        <span class="text-xs font-semibold text-slate-600">
+          Hover or tap any bar to inspect daily budget &amp; cumulative reach
+        </span>
+      </div>
+
+      <div class="festival-card rounded-3xl p-5 sm:p-7 space-y-6">
+        <!-- Chart Canvas Wrapper -->
+        <div class="relative w-full h-64 sm:h-80">
+          <canvas id="pacingChartCanvas"></canvas>
+        </div>
+
+        <!-- 3 Phase Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
+          <div class="rounded-2xl bg-[#FFF5F8] border border-[#8B0A3D]/20 p-4 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span id="phase1Tag" class="text-[11px] font-extrabold uppercase tracking-wider text-[#8B0A3D]">Phase 1 • Days 1–4</span>
+              <span class="w-3 h-3 rounded-full bg-[#8B0A3D]"></span>
+            </div>
+            <h3 class="font-display font-extrabold text-sm text-[#180912]">Learning &amp; Creative Testing</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Steady baseline daily budget while Meta exits its 4-day learning phase and identifies top-performing comedian hooks across Nashik.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-amber-50/80 border border-amber-400/50 p-4 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span id="phase2Tag" class="text-[11px] font-extrabold uppercase tracking-wider text-amber-800">Phase 2 • Days 5–10</span>
+              <span class="w-3 h-3 rounded-full bg-[#FFC107]"></span>
+            </div>
+            <h3 class="font-display font-extrabold text-sm text-[#180912]">Post-Learning Scale-Up (+30%)</h3>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Once learning stabilizes on Day 5, budget steps up by +30% onto winning creatives to drive high-intent BookMyShow &amp; Fizmaa traffic.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-rose-50/90 border border-[#C8104E]/30 p-4 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span id="phase3Tag" class="text-[11px] font-extrabold uppercase tracking-wider text-[#C8104E]">Phase 3 • Final Days</span>
+              <span class="w-3 h-3 rounded-full bg-[#C8104E]"></span>
+            </div>
+            <h3 class="font-display font-extrabold text-sm text-[#180912]">Last-Chance Urgency → BMS Handoff</h3>
+            <p id="phase3Desc" class="text-xs text-slate-700 leading-relaxed">
+              Maximum pre-handoff urgency push through 23 Dec, cleanly handing off the final 72 hours (24–26 Dec) to BookMyShow’s platform push.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Live Meta Ads Manager Audience & Budget Proof Section -->
+    <section id="screenshots" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#C8104E]">Step 03 • Platform Verification</span>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-[#180912] mt-0.5">
+            Meta Ads Manager Audience &amp; Budget Proofs
+          </h2>
+        </div>
+        <span class="text-xs font-bold text-[#8B0A3D]">
+          Verified Pool: 2,18,300 – 2,56,900 (Nashik + 17 km, Age 18–38)
+        </span>
+      </div>
+
+      <!-- Mobile Tabs -->
+      <div class="flex md:hidden gap-2 p-1.5 rounded-2xl bg-[#1E0A16]">
+        <button type="button" data-tab="500" class="proof-tab flex-1 py-2 text-xs font-extrabold rounded-xl bg-[#FFD600] text-[#180912]">₹500 / day</button>
+        <button type="button" data-tab="750" class="proof-tab flex-1 py-2 text-xs font-bold rounded-xl text-pink-200">₹750 / day</button>
+        <button type="button" data-tab="1000" class="proof-tab flex-1 py-2 text-xs font-bold rounded-xl text-pink-200">₹1,000 / day</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Proof Card 1: ₹500 -->
+        <div data-proof-card="500" class="proof-card festival-card rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="px-4 py-3 bg-[#1E0A16] text-white flex items-center justify-between">
+              <div>
+                <span class="text-xs font-extrabold block">Ads Manager • ₹500 / Day</span>
+                <span class="text-[11px] text-pink-200/80">Est. Audience: 2,18,300 – 2,56,900</span>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-white/15 text-amber-200">Starter</span>
+            </div>
+
+            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+              <img
+                id="proof-img-500"
+                src="screenshots/budget-500.png"
+                alt="Meta Ads Manager Screenshot for ₹500 Daily Budget"
+                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹500 / Day Setup')"
+                onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-500').classList.remove('hidden');"
+              />
+              <div id="proof-fallback-500" class="hidden p-5 text-center text-white space-y-1.5">
+                <div class="inline-block px-2.5 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-extrabold text-xs">
+                  Pool: 2,18,300 – 2,56,900
+                </div>
+                <p class="text-xs font-bold">₹500 / Day Ads Manager Screenshot</p>
+                <p class="text-[11px] text-pink-200/80">Upload <code class="text-amber-300">screenshots/budget-500.png</code> or preview below.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-[#FFF5F8] border-t border-[#8B0A3D]/15 flex items-center justify-between">
+            <label class="text-xs font-bold text-[#8B0A3D] hover:text-[#C8104E] cursor-pointer">
+              <span>Preview Local PNG</span>
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalProof(event, '500')" />
+            </label>
+            <button type="button" onclick="openLightbox(document.getElementById('proof-img-500').src, 'Meta Ads Manager Proof — ₹500 / Day Setup')" class="text-xs font-bold text-[#180912] hover:text-[#C8104E] cursor-pointer">
+              Zoom ↗
+            </button>
+          </div>
+        </div>
+
+        <!-- Proof Card 2: ₹750 -->
+        <div data-proof-card="750" class="proof-card hidden md:flex festival-card rounded-2xl overflow-hidden flex-col justify-between">
+          <div>
+            <div class="px-4 py-3 bg-[#1E0A16] text-white flex items-center justify-between">
+              <div>
+                <span class="text-xs font-extrabold block">Ads Manager • ₹750 / Day</span>
+                <span class="text-[11px] text-pink-200/80">Est. Audience: 2,18,300 – 2,56,900</span>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-400/20 text-amber-300">Balanced</span>
+            </div>
+
+            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+              <img
+                id="proof-img-750"
+                src="screenshots/budget-750.png"
+                alt="Meta Ads Manager Screenshot for ₹750 Daily Budget"
+                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹750 / Day Setup')"
+                onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-750').classList.remove('hidden');"
+              />
+              <div id="proof-fallback-750" class="hidden p-5 text-center text-white space-y-1.5">
+                <div class="inline-block px-2.5 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-extrabold text-xs">
+                  Pool: 2,18,300 – 2,56,900
+                </div>
+                <p class="text-xs font-bold">₹750 / Day Ads Manager Screenshot</p>
+                <p class="text-[11px] text-pink-200/80">Upload <code class="text-amber-300">screenshots/budget-750.png</code> or preview below.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-[#FFF5F8] border-t border-[#8B0A3D]/15 flex items-center justify-between">
+            <label class="text-xs font-bold text-[#8B0A3D] hover:text-[#C8104E] cursor-pointer">
+              <span>Preview Local PNG</span>
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalProof(event, '750')" />
+            </label>
+            <button type="button" onclick="openLightbox(document.getElementById('proof-img-750').src, 'Meta Ads Manager Proof — ₹750 / Day Setup')" class="text-xs font-bold text-[#180912] hover:text-[#C8104E] cursor-pointer">
+              Zoom ↗
+            </button>
+          </div>
+        </div>
+
+        <!-- Proof Card 3: ₹1,000 -->
+        <div data-proof-card="1000" class="proof-card hidden md:flex festival-card rounded-2xl overflow-hidden flex-col justify-between ring-2 ring-[#FFD600]">
+          <div>
+            <div class="px-4 py-3 bg-[#1E0A16] text-white flex items-center justify-between">
+              <div>
+                <span class="text-xs font-extrabold block">Ads Manager • ₹1,000 / Day</span>
+                <span class="text-[11px] text-pink-200/80">Est. Audience: 2,18,300 – 2,56,900</span>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-[#FFD600] text-[#180912]">Recommended</span>
+            </div>
+
+            <div class="relative aspect-[16/10] bg-[#180912] flex items-center justify-center overflow-hidden group">
+              <img
+                id="proof-img-1000"
+                src="screenshots/budget-1000.png"
+                alt="Meta Ads Manager Screenshot for ₹1,000 Daily Budget"
+                class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover:scale-[1.02]"
+                onclick="openLightbox(this.src, 'Meta Ads Manager Proof — ₹1,000 / Day Setup')"
+                onerror="this.classList.add('hidden'); document.getElementById('proof-fallback-1000').classList.remove('hidden');"
+              />
+              <div id="proof-fallback-1000" class="hidden p-5 text-center text-white space-y-1.5">
+                <div class="inline-block px-2.5 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-extrabold text-xs">
+                  Pool: 2,18,300 – 2,56,900
+                </div>
+                <p class="text-xs font-bold">₹1,000 / Day Ads Manager Screenshot</p>
+                <p class="text-[11px] text-pink-200/80">Upload <code class="text-amber-300">screenshots/budget-1000.png</code> or preview below.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-[#FFF5F8] border-t border-[#8B0A3D]/15 flex items-center justify-between">
+            <label class="text-xs font-bold text-[#8B0A3D] hover:text-[#C8104E] cursor-pointer">
+              <span>Preview Local PNG</span>
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalProof(event, '1000')" />
+            </label>
+            <button type="button" onclick="openLightbox(document.getElementById('proof-img-1000').src, 'Meta Ads Manager Proof — ₹1,000 / Day Setup')" class="text-xs font-bold text-[#180912] hover:text-[#C8104E] cursor-pointer">
+              Zoom ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. One-Click WhatsApp Approval / Summary Copy Banner -->
+    <section class="plum-panel rounded-3xl p-6 sm:p-8 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+      <div class="space-y-2 max-w-2xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-[#FFD600] text-[#180912] text-[11px] font-extrabold uppercase tracking-wider">
+          Ready to Launch • Instant Sign-Off
+        </span>
+        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-white">
+          Approve Your Selected Budget Tier in One Tap
+        </h2>
+        <p class="text-xs sm:text-sm text-pink-100/90 leading-relaxed">
+          Copy the live formatted summary of your chosen Launch Date, End Date (pre-BookMyShow takeover), Daily Budget Tier, and Base + 18% GST total to paste directly into the AGOG.live WhatsApp group.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
+        <button type="button" id="copyWhatsappBtn" class="px-6 py-3.5 rounded-2xl bg-[#FFD600] hover:bg-[#FFC107] text-[#180912] font-display font-extrabold text-sm shadow-lg transition cursor-pointer text-center">
+          Copy Approval Summary for WhatsApp
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="bg-[#180912] text-pink-100/80 border-t border-pink-950 py-8 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="text-center sm:text-left space-y-1">
+        <div class="font-display font-bold text-white">
+          AGOG.live × Nashik Comedy Fest 2026
+        </div>
+        <div class="text-pink-200/70">
+          Sat, 26 Dec 2026 • Gurudakshina Auditorium, Nashik
+        </div>
+      </div>
+
+      <div class="text-center sm:text-right space-y-1">
+        <div>
+          <a href="https://the-legend1011.github.io/padmasambhavk.github.io/" target="_blank" rel="noopener noreferrer" class="font-bold text-[#FFD600] hover:underline">
+            Padmasambhav Digital • Performance Marketing &amp; Growth Systems ↗
+          </a>
+        </div>
+        <div class="text-[11px] text-pink-200/60">
+          Estimates modeled on Nashik + 17 km Meta Ads Manager audience benchmarks.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm p-4 sm:p-8 flex items-center justify-center" onclick="closeLightbox()">
+    <div class="max-w-5xl w-full bg-[#1E0A16] border border-amber-400/30 rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+      <div class="px-4 py-3 border-b border-white/10 flex items-center justify-between text-white">
+        <span id="lightboxCaption" class="text-xs sm:text-sm font-bold">Meta Ads Manager Screenshot</span>
+        <button type="button" onclick="closeLightbox()" class="px-3 py-1 rounded-lg bg-[#FFD600] text-[#180912] text-xs font-extrabold cursor-pointer">
+          Close ✕
+        </button>
+      </div>
+      <div class="p-3 sm:p-5 bg-[#12050D] flex items-center justify-center max-h-[80vh] overflow-auto">
+        <img id="lightboxImg" src="" alt="Zoomed Meta Ads Manager Proof" class="max-w-full max-h-[72vh] rounded-lg object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // State
+    let launchDay = 10;      // 10 Dec 2026 (Day 1) .. 17 Dec 2026
+    let endDay = 23;         // 22 Dec 2026 or 23 Dec 2026 (72-hr BMS handoff)
+    let baseBudget = 1000;   // ₹500 .. ₹1,500
+    let scaleMode = 'scale'; // 'scale' (+30% after Day 4) or 'flat'
+    let pacingChart = null;
+
+    const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+    function formatINR(val) {
+      return Math.round(val).toLocaleString('en-IN');
+    }
+
+    function formatCompactINR(val) {
+      if (val >= 100000) {
+        return '₹' + (val / 100000).toFixed(2) + 'L';
+      }
+      return '₹' + (val / 1000).toFixed(1) + 'K';
+    }
+
+    // Build daily schedule from launchDay through endDay
+    function buildSchedule() {
+      const totalDays = Math.max(1, endDay - launchDay + 1);
+      const days = [];
+
+      for (let i = 0; i < totalDays; i++) {
+        const dayNum = i + 1;
+        const dom = launchDay + i;
+        const dObj = new Date(2026, 11, dom);
+        const weekday = DAY_NAMES[dObj.getDay()];
+
+        let phase = 1;
+        if (dayNum <= 4) {
+          phase = 1; // Days 1-4: Learning & Creative Testing
+        } else if (dom >= endDay - 2) {
+          phase = 3; // Final 3 days before Dec 22/23 handoff
+        } else {
+          phase = 2; // Days 5+ Post-Learning Scale-Up
+        }
+
+        const multiplier = (scaleMode === 'scale' && dayNum >= 5) ? 1.30 : 1.0;
+        const dailySpend = Math.round(baseBudget * multiplier);
+
+        // ~₹110 - ₹150 CPM in Nashik -> ~6.6 to 11.2 unique reach per rupee
+        const dailyReachMid = Math.round(dailySpend * 8.8);
+
+        days.push({
+          dayNum,
+          dom,
+          label: `${dom} Dec (${weekday})`,
+          shortLabel: `D${dayNum} • ${dom} Dec`,
+          phase,
+          dailySpend,
+          dailyReachMid
+        });
+      }
+
+      return days;
+    }
+
+    function computeModel() {
+      const schedule = buildSchedule();
+      const totalDays = schedule.length;
+
+      const baseSpend = schedule.reduce((acc, d) => acc + d.dailySpend, 0);
+      const gstAmount = Math.round(baseSpend * 0.18);
+      const totalPayable = baseSpend + gstAmount;
+
+      const avgDailySpend = baseSpend / totalDays;
+      const dailyReachLow = Math.round(avgDailySpend * 6.4);
+      const dailyReachHigh = Math.round(avgDailySpend * 11.0);
+
+      // Unique cumulative reach across the 218,300 - 256,900 Nashik + 17 km pool
+      let runningUnique = 0;
+      const cumulativeReachSeries = schedule.map((d) => {
+        // Diminishing overlap factor as cumulative reach approaches the 2.37L pool
+        const saturationFactor = Math.max(0.45, 1 - (runningUnique / 320000));
+        runningUnique += Math.round(d.dailyReachMid * saturationFactor);
+        return Math.min(245000, runningUnique);
+      });
+
+      const uniqueReachLow = Math.min(215000, Math.round(baseSpend * 4.6));
+      const uniqueReachHigh = Math.min(255000, Math.round(baseSpend * 7.55));
+
+      // Landing Page Views to BookMyShow (₹8 to ₹15 per LPV)
+      const lpvLow = Math.round(baseSpend / 15.0);
+      const lpvHigh = Math.round(baseSpend / 8.0);
+
+      // Projected Ticket Sales (~5.2% to 8.3% LPV conversion; blended ticket ~₹1,250)
+      const ticketsLow = Math.max(6, Math.round(lpvLow * 0.052));
+      const ticketsHigh = Math.max(15, Math.round(lpvHigh * 0.083));
+
+      const blendedTicket = 1250;
+      const grossRevLow = ticketsLow * blendedTicket;
+      const grossRevHigh = ticketsHigh * blendedTicket;
+      const breakEvenTickets = Math.max(1, Math.ceil(totalPayable / blendedTicket));
+
+      return {
+        schedule,
+        totalDays,
+        baseSpend,
+        gstAmount,
+        totalPayable,
+        dailyReachLow,
+        dailyReachHigh,
+        uniqueReachLow,
+        uniqueReachHigh,
+        cumulativeReachSeries,
+        lpvLow,
+        lpvHigh,
+        ticketsLow,
+        ticketsHigh,
+        grossRevLow,
+        grossRevHigh,
+        breakEvenTickets
+      };
+    }
+
+    function renderUI() {
+      const m = computeModel();
+
+      // Active Window Pill
+      document.getElementById('activeWindowPill').textContent = `${m.totalDays} Days (${launchDay} Dec – ${endDay} Dec)`;
+
+      // Update Tier Card Subtitles dynamically
+      document.getElementById('tierSub500').textContent = `Steady Nashik presence across ${m.totalDays} active days.`;
+      document.getElementById('tierSub750').textContent = `Higher frequency for comedy fans across ${m.totalDays} days.`;
+      document.getElementById('tierSub1000').textContent = `Optimal BookMyShow click velocity & reach.`;
+      document.getElementById('tierSub1200').textContent = `Dominates Nashik Reels ahead of ${endDay} Dec handoff.`;
+
+      // Update Tier Active Styling
+      document.querySelectorAll('.tier-btn').forEach((btn) => {
+        const val = Number(btn.dataset.tier);
+        if (val === baseBudget) {
+          btn.classList.add('tier-active');
+        } else {
+          btn.classList.remove('tier-active');
+        }
+      });
+
+      // Update Slider
+      document.getElementById('sliderLabel').textContent = formatINR(baseBudget);
+      document.getElementById('budgetSlider').value = baseBudget;
+
+      // Update KPI Cards
+      document.getElementById('kpiActiveDays').textContent = m.totalDays;
+      document.getElementById('kpiDateRangeText').textContent = `${launchDay} Dec – ${endDay} Dec 2026`;
+
+      document.getElementById('kpiTotalPayable').textContent = '₹' + formatINR(m.totalPayable);
+      document.getElementById('kpiBaseSpend').textContent = '₹' + formatINR(m.baseSpend);
+      document.getElementById('kpiGstAmount').textContent = '₹' + formatINR(m.gstAmount);
+
+      document.getElementById('kpiUniqueReach').textContent = `${formatINR(m.uniqueReachLow)} – ${formatINR(m.uniqueReachHigh)}`;
+      document.getElementById('kpiDailyReach').textContent = `${formatINR(m.dailyReachLow)} – ${formatINR(m.dailyReachHigh)}`;
+
+      document.getElementById('kpiLpv').textContent = `${formatINR(m.lpvLow)} – ${formatINR(m.lpvHigh)}`;
+
+      document.getElementById('kpiTickets').textContent = `${m.ticketsLow} – ${m.ticketsHigh}`;
+      document.getElementById('kpiGrossRev').textContent = `${formatCompactINR(m.grossRevLow)} – ${formatCompactINR(m.grossRevHigh)}`;
+      document.getElementById('kpiBreakEven').textContent = `${m.breakEvenTickets} tickets`;
+
+      // Update Phase Tags dynamically
+      const p1End = Math.min(m.totalDays, 4);
+      document.getElementById('phase1Tag').textContent = `Phase 1 • Days 1–${p1End}`;
+      if (m.totalDays > 4) {
+        const p2End = Math.max(5, m.totalDays - 3);
+        document.getElementById('phase2Tag').textContent = `Phase 2 • Days 5–${p2End}`;
+        document.getElementById('phase3Tag').textContent = `Phase 3 • Days ${Math.min(m.totalDays, p2End + 1)}–${m.totalDays}`;
+      } else {
+        document.getElementById('phase2Tag').textContent = `Phase 2 • Post-Day 4 Scale`;
+        document.getElementById('phase3Tag').textContent = `Phase 3 • Handoff`;
+      }
+      document.getElementById('phase3Desc').textContent =
+        `Maximum pre-handoff urgency push through ${endDay} Dec, cleanly handing off the final ${26 - endDay} days (${endDay + 1}–26 Dec) to BookMyShow’s platform push.`;
+
+      renderChart(m);
+    }
+
+    function renderChart(model) {
+      const ctx = document.getElementById('pacingChartCanvas').getContext('2d');
+      const labels = model.schedule.map((d) => d.shortLabel);
+      const spendData = model.schedule.map((d) => d.dailySpend);
+      const barColors = model.schedule.map((d) => {
+        if (d.phase === 1) return '#8B0A3D';
+        if (d.phase === 2) return '#FFC107';
+        return '#C8104E';
+      });
+
+      if (pacingChart) {
+        pacingChart.data.labels = labels;
+        pacingChart.data.datasets[0].data = spendData;
+        pacingChart.data.datasets[0].backgroundColor = barColors;
+        pacingChart.data.datasets[1].data = model.cumulativeReachSeries;
+        pacingChart.update();
+        return;
+      }
+
+      pacingChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Daily Ad Spend (₹)',
+              data: spendData,
+              backgroundColor: barColors,
+              borderRadius: 8,
+              yAxisID: 'ySpend',
+              order: 2
+            },
+            {
+              label: 'Cumulative Unique Nashik Reach',
+              data: model.cumulativeReachSeries,
+              type: 'line',
+              borderColor: '#180912',
+              backgroundColor: '#FFD600',
+              pointBackgroundColor: '#FFD600',
+              pointBorderColor: '#180912',
+              pointBorderWidth: 2,
+              pointRadius: 4,
+              borderWidth: 2.5,
+              tension: 0.32,
+              yAxisID: 'yReach',
+              order: 1
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: {
+            mode: 'index',
+            intersect: false
+          },
+          plugins: {
+            legend: {
+              position: 'top',
+              labels: {
+                color: '#180912',
+                font: { family: 'Inter', weight: '700', size: 11 },
+                usePointStyle: true
+              }
+            },
+            tooltip: {
+              backgroundColor: '#1E0A16',
+              titleColor: '#FFD600',
+              bodyColor: '#FFFDF8',
+              padding: 12,
+              cornerRadius: 10,
+              callbacks: {
+                label: function (context) {
+                  if (context.dataset.yAxisID === 'ySpend') {
+                    return ` Daily Spend: ₹${Number(context.raw).toLocaleString('en-IN')}`;
+                  }
+                  return ` Cumulative Reach: ~${Number(context.raw).toLocaleString('en-IN')} people`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: {
+                color: '#475569',
+                font: { family: 'Inter', weight: '600', size: 10 }
+              }
+            },
+            ySpend: {
+              type: 'linear',
+              position: 'left',
+              beginAtZero: true,
+              suggestedMax: 1800,
+              grid: { color: 'rgba(139, 10, 61, 0.08)' },
+              ticks: {
+                color: '#8B0A3D',
+                font: { family: 'Inter', weight: '700', size: 10 },
+                callback: (v) => '₹' + v
+              }
+            },
+            yReach: {
+              type: 'linear',
+              position: 'right',
+              beginAtZero: true,
+              grid: { drawOnChartArea: false },
+              ticks: {
+                color: '#180912',
+                font: { family: 'Inter', weight: '700', size: 10 },
+                callback: (v) => (v >= 1000 ? Math.round(v / 1000) + 'K' : v)
+              }
+            }
+          }
+        }
+      });
+    }
+
+    // Event Listeners
+    document.getElementById('launchDateSelect').addEventListener('change', (e) => {
+      launchDay = Number(e.target.value);
+      renderUI();
+    });
+
+    document.querySelectorAll('.end-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        endDay = Number(btn.dataset.end);
+        document.querySelectorAll('.end-btn').forEach((b) => {
+          const isSelected = Number(b.dataset.end) === endDay;
+          if (isSelected) {
+            b.className = 'end-btn text-left p-3 rounded-xl border-2 border-[#180912] bg-[#FFD600] text-[#180912] shadow-sm transition cursor-pointer';
+          } else {
+            b.className = 'end-btn text-left p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-[#C8104E]/50 text-[#180912] transition cursor-pointer';
+          }
+        });
+        renderUI();
+      });
+    });
+
+    document.querySelectorAll('.tier-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        baseBudget = Number(btn.dataset.tier);
+        renderUI();
+      });
+    });
+
+    document.getElementById('budgetSlider').addEventListener('input', (e) => {
+      baseBudget = Number(e.target.value);
+      renderUI();
+    });
+
+    const flatModeBtn = document.getElementById('flatModeBtn');
+    const scaleModeBtn = document.getElementById('scaleModeBtn');
+    const scaleStatusPill = document.getElementById('scaleStatusPill');
+    const scaleModeExplainer = document.getElementById('scaleModeExplainer');
+
+    flatModeBtn.addEventListener('click', () => {
+      scaleMode = 'flat';
+      flatModeBtn.className = 'py-2 px-3 rounded-lg text-xs font-extrabold bg-[#180912] text-[#FFD600] shadow-sm transition cursor-pointer';
+      scaleModeBtn.className = 'py-2 px-3 rounded-lg text-xs font-bold text-slate-600 hover:text-[#180912] transition cursor-pointer';
+      scaleStatusPill.textContent = 'Flat Pacing';
+      scaleStatusPill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-800';
+      scaleModeExplainer.innerHTML = 'Maintains an equal daily spend across all active days without stepping up after the learning phase.';
+      renderUI();
+    });
+
+    scaleModeBtn.addEventListener('click', () => {
+      scaleMode = 'scale';
+      scaleModeBtn.className = 'py-2 px-3 rounded-lg text-xs font-extrabold bg-[#FFD600] text-[#180912] shadow-sm transition cursor-pointer';
+      flatModeBtn.className = 'py-2 px-3 rounded-lg text-xs font-bold text-slate-600 hover:text-[#180912] transition cursor-pointer';
+      scaleStatusPill.textContent = '+30% Post-Learning Active';
+      scaleStatusPill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#C8104E] text-white';
+      scaleModeExplainer.innerHTML = 'Keeps spend steady during <strong>Days 1–4 (Meta Learning Phase)</strong>, then steps up daily spend by <strong>+30% from Day 5 onward</strong> once winning comedian reels stabilize.';
+      renderUI();
+    });
+
+    // Mobile Screenshot Tabs
+    document.querySelectorAll('.proof-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        document.querySelectorAll('.proof-tab').forEach((t) => {
+          t.className = 'proof-tab flex-1 py-2 text-xs font-bold rounded-xl text-pink-200';
+        });
+        tab.className = 'proof-tab flex-1 py-2 text-xs font-extrabold rounded-xl bg-[#FFD600] text-[#180912]';
+
+        document.querySelectorAll('.proof-card').forEach((card) => {
+          if (card.dataset.proofCard === target) {
+            card.classList.remove('hidden');
+            card.classList.add('flex');
+          } else {
+            card.classList.add('hidden');
+            card.classList.remove('flex');
+          }
+        });
+      });
+    });
+
+    // Local PNG Preview Handler
+    function previewLocalProof(event, tier) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const img = document.getElementById(`proof-img-${tier}`);
+        const fb = document.getElementById(`proof-fallback-${tier}`);
+        img.src = e.target.result;
+        img.classList.remove('hidden');
+        if (fb) fb.classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Lightbox Controls
+    function openLightbox(src, caption) {
+      if (!src || src.endsWith('/')) return;
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // One-Click WhatsApp Summary Copy
+    document.getElementById('copyWhatsappBtn').addEventListener('click', () => {
+      const m = computeModel();
+      const handoffNote = endDay === 23
+        ? '23 Dec 2026 (3 Days Before Show — BMS Takeover)'
+        : '22 Dec 2026 (4 Days Before Show — BMS Takeover)';
+
+      const text = [
+        `*AGOG.live × Nashik Comedy Fest 2026 — Meta Ads Approval Summary*`,
+        `• Campaign Window: *${launchDay} Dec – ${handoffNote}* (${m.totalDays} Active Days)`,
+        `• Starting Daily Budget: *₹${formatINR(baseBudget)}/day* (${scaleMode === 'scale' ? 'Post-Learning Scale-Up +30% from Day 5' : 'Flat Daily Spend'})`,
+        `• Base Ad Spend: *₹${formatINR(m.baseSpend)}*`,
+        `• + 18% Meta GST: *₹${formatINR(m.gstAmount)}*`,
+        `• Total Payable: *₹${formatINR(m.totalPayable)}*`,
+        `• Est. Unique Nashik Reach: *${formatINR(m.uniqueReachLow)} – ${formatINR(m.uniqueReachHigh)}*`,
+        `• Est. BookMyShow Page Visits: *${formatINR(m.lpvLow)} – ${formatINR(m.lpvHigh)}*`,
+        `• Projected Ticket Sales: *${m.ticketsLow} – ${m.ticketsHigh} tickets* (~${formatCompactINR(m.grossRevLow)} – ${formatCompactINR(m.grossRevHigh)} gross)`,
+        `_Prepared by Padmasambhav Digital_`
+      ].join('\n');
+
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+
+      const btn = document.getElementById('copyWhatsappBtn');
+      const prev = btn.textContent;
+      btn.textContent = 'Copied Approval Summary ✓';
+      setTimeout(() => {
+        btn.textContent = prev;
+      }, 2400);
+    });
+
+    window.addEventListener('DOMContentLoaded', renderUI);
+  </script>
+</body>
+</html>
