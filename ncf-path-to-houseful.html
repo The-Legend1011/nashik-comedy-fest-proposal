@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NCF 2026 • Path to 660 Houseful (All-Channel Simulator) | Padmasambhav Digital</title>
+  <title>NCF 2026 • Path to 660 Houseful | Padmasambhav Digital</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,21 +29,14 @@
     }
     .glass-panel {
       background: linear-gradient(160deg, rgba(38, 12, 26, 0.96) 0%, rgba(24, 8, 17, 0.98) 100%);
-      border: 1px solid rgba(255, 214, 0, 0.18);
+      border: 1px solid rgba(255, 214, 0, 0.2);
       box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.65);
-    }
-    .hero-banner {
-      background:
-        radial-gradient(circle at 12% 15%, rgba(255, 214, 0, 0.22) 0%, transparent 42%),
-        radial-gradient(circle at 88% 20%, rgba(200, 16, 78, 0.32) 0%, transparent 42%),
-        linear-gradient(135deg, #4D0522 0%, #730833 50%, #2B0819 100%);
-      border: 1px solid rgba(255, 214, 0, 0.25);
     }
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
       width: 100%;
-      height: 10px;
+      height: 12px;
       border-radius: 999px;
       background: #3B1829;
       outline: none;
@@ -51,27 +44,30 @@
     input[type="range"]::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
-      width: 24px;
-      height: 24px;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       background: linear-gradient(135deg, #FFD600, #FFC107);
       cursor: pointer;
       border: 3px solid #180912;
-      box-shadow: 0 0 12px rgba(255, 214, 0, 0.5);
+      box-shadow: 0 0 14px rgba(255, 214, 0, 0.55);
     }
     .seat {
-      width: 11px;
-      height: 10px;
+      width: 13px;
+      height: 12px;
       border-radius: 3px 3px 1px 1px;
-      transition: background-color 0.22s ease, box-shadow 0.22s ease;
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
     }
-    @media (min-width: 640px) {
-      .seat { width: 13px; height: 11px; }
+    @media (min-width: 1280px) {
+      .seat { width: 16px; height: 14px; }
     }
-    .seat-sold     { background-color: #FFD600; box-shadow: 0 0 6px rgba(255, 214, 0, 0.45); }
-    .seat-meta     { background-color: #10B981; box-shadow: 0 0 5px rgba(16, 185, 129, 0.35); }
-    .seat-organic  { background-color: #3B82F6; box-shadow: 0 0 5px rgba(59, 130, 246, 0.35); }
-    .seat-bms      { background-color: #EC4899; box-shadow: 0 0 5px rgba(236, 72, 153, 0.35); }
+    @media (min-width: 1536px) {
+      .seat { width: 18px; height: 15px; }
+    }
+    .seat-sold     { background-color: #FFD600; box-shadow: 0 0 6px rgba(255, 214, 0, 0.5); }
+    .seat-meta     { background-color: #10B981; box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
+    .seat-organic  { background-color: #3B82F6; box-shadow: 0 0 5px rgba(59, 130, 246, 0.4); }
+    .seat-bms      { background-color: #EC4899; box-shadow: 0 0 5px rgba(236, 72, 153, 0.4); }
     .seat-empty    { background-color: #2D2230; }
     .pill-active {
       background: #FFD600 !important;
@@ -81,251 +77,204 @@
     }
   </style>
 </head>
-<body class="min-h-screen antialiased pb-16">
+<body class="min-h-screen antialiased pb-12">
 
-  <!-- Sticky Header -->
+  <!-- Compact Sticky Header -->
   <header class="sticky top-0 z-40 bg-[#12060D]/95 backdrop-blur-md border-b border-pink-900/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="w-full max-w-[1600px] mx-auto px-4 lg:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="px-2.5 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-xs tracking-tight">
+        <div class="px-3 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-sm tracking-tight">
           NCF 2026
         </div>
         <div>
-          <h1 class="font-display font-extrabold text-sm sm:text-base text-white leading-tight">
+          <h1 class="font-display font-extrabold text-base lg:text-lg text-white leading-tight">
             Path to 660 Houseful • Full-Channel Growth Simulator
           </h1>
-          <p class="text-[11px] text-pink-200/75">
-            Sat, 26 Dec 2026 • Gurudakshina Auditorium • Meta Ads + Organic + BookMyShow Takeover
+          <p class="text-xs text-pink-200/80">
+            Gurudakshina Auditorium • Sat, 26 Dec • <strong>1,96,079</strong> reach • <strong>9,859</strong> BMS visits at <strong>₹0.69</strong> (vs ₹8–₹15 proposal)
           </p>
         </div>
       </div>
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-[11px] font-bold">
-        ✓ Meta Beating Proposal by ~11x
-      </span>
+      <div class="flex items-center gap-2.5">
+        <span class="px-3 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-bold">
+          Meta ~11x Better Than Proposal
+        </span>
+        <span class="px-3 py-1.5 rounded-full bg-rose-500/20 border border-rose-400/40 text-rose-200 text-xs font-bold">
+          Wallet Left: ~₹216.61
+        </span>
+      </div>
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
+  <main class="w-full max-w-[1600px] mx-auto px-4 lg:px-6 pt-4 space-y-6">
 
-    <!-- Top Score Strip: Proposal vs. Actuals -->
-    <section class="hero-banner rounded-3xl p-5 sm:p-7 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <span class="px-3 py-1 rounded-full bg-[#FFD600] text-[#180912] text-[11px] font-extrabold uppercase tracking-wider">
-          Conservative Proposal vs. Live Actuals (Dec 11–19)
-        </span>
-        <span class="text-xs text-amber-200 font-semibold">Wallet Left: ~₹216.61 • Recharge Needed Today</span>
-      </div>
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
-          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Unique Nashik Reach</span>
-          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">1,96,079</strong>
-          <span class="text-[11px] text-emerald-300 block">Proposal: 78k–1.28L ✓</span>
-        </div>
-        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
-          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">BookMyShow LPVs</span>
-          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">9,859</strong>
-          <span class="text-[11px] text-emerald-300 block">Proposal: 1,125–2,110 ✓</span>
-        </div>
-        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
-          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Cost per BMS Visit</span>
-          <strong class="font-display text-xl sm:text-2xl font-extrabold text-[#FFD600]">₹0.69</strong>
-          <span class="text-[11px] text-emerald-300 block">Proposal: ₹8–₹15 (~11x better)</span>
-        </div>
-        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
-          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Confirmed Sold</span>
-          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">140 / 660</strong>
-          <span class="text-[11px] text-pink-200/80 block">Warm Pool: ~51,000 viewers</span>
-        </div>
-      </div>
-    </section>
+    <!-- ABOVE THE FOLD: Widescreen Presentation War Room (100% Zoom Ready) -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-stretch">
 
-    <!-- Main Workspace -->
-    <section class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
-
-      <!-- Left 8 Cols -->
-      <div class="xl:col-span-8 space-y-5">
-
-        <!-- Control Bar -->
-        <div class="glass-panel rounded-3xl p-5 space-y-5">
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
-            <!-- Meta Daily Budget Slider -->
-            <div class="md:col-span-6 space-y-2.5">
-              <div class="flex items-center justify-between">
-                <label for="budgetSlider" class="text-xs font-extrabold uppercase tracking-wider text-amber-300">
-                  1. Meta Ads Daily Budget (Dec 19–23)
-                </label>
-                <span class="font-display text-2xl font-extrabold text-[#FFD600]">
-                  ₹<span id="budgetVal">2,000</span><span class="text-xs font-semibold text-pink-200/80">/day</span>
-                </span>
-              </div>
-              <input id="budgetSlider" type="range" min="1000" max="3500" step="100" value="2000" />
-              <div class="flex justify-between text-[10px] text-pink-200/70 font-semibold">
-                <span>₹1,000</span>
-                <span>₹1,500</span>
-                <span>₹2,000 (Rec.)</span>
-                <span>₹2,500</span>
-                <span>₹3,000</span>
-                <span>₹3,500</span>
-              </div>
-            </div>
-
-            <!-- Overall Campaign Momentum Mode -->
-            <div class="md:col-span-6 space-y-2">
-              <span class="text-[10px] font-extrabold uppercase tracking-wider text-pink-200/80 block">
-                2. Overall Execution Mode (All Channels Combined)
-              </span>
-              <div class="grid grid-cols-3 gap-1.5">
-                <button type="button" data-mode="conservative" class="mode-btn px-2 py-2.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
-                  Steady Pace
-                </button>
-                <button type="button" data-mode="realistic" class="mode-btn pill-active px-2 py-2.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
-                  Strong Push
-                </button>
-                <button type="button" data-mode="optimistic" class="mode-btn px-2 py-2.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
-                  Houseful Surge
-                </button>
-              </div>
-              <p class="text-[10px] text-pink-200/65">
-                Combines <strong>Meta Paid Ads</strong> + <strong>Organic/Offline Team Push</strong> + <strong>BMS Final 72-Hr Takeover</strong>.
-              </p>
-            </div>
-          </div>
-
-          <!-- 4 Live Math Output Chips -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 border-t border-white/10">
-            <div class="rounded-xl bg-black/30 p-3">
-              <span class="text-[10px] uppercase text-amber-300 font-bold block">Recharge Today (incl. GST)</span>
-              <strong id="kpiRecharge" class="font-display text-lg font-extrabold text-white">₹11,310</strong>
-              <span id="kpiSplit" class="text-[10px] text-pink-200/75 block">₹1,300 Cold / ₹700 Warm</span>
-            </div>
-            <div class="rounded-xl bg-black/30 p-3">
-              <span class="text-[10px] uppercase text-emerald-300 font-bold block">Meta Ads Lift (Dec 19–23)</span>
-              <strong id="kpiMeta" class="font-display text-lg font-extrabold text-emerald-400">+190 Seats</strong>
-              <span id="kpiLpv" class="text-[10px] text-pink-200/75 block">~9,350 new BMS visits</span>
-            </div>
-            <div class="rounded-xl bg-black/30 p-3">
-              <span class="text-[10px] uppercase text-blue-300 font-bold block">Organic + BMS Takeover</span>
-              <strong id="kpiOther" class="font-display text-lg font-extrabold text-blue-400">+255 Seats</strong>
-              <span class="text-[10px] text-pink-200/75 block">Comics, colleges &amp; Dec 24–26</span>
-            </div>
-            <div class="rounded-xl bg-black/30 p-3">
-              <span class="text-[10px] uppercase text-[#FFD600] font-bold block">Projected Total Fill</span>
-              <strong id="kpiTotal" class="font-display text-lg font-extrabold text-[#FFD600]">585 / 660</strong>
-              <span id="kpiOcc" class="text-[10px] text-emerald-300 block font-bold">89% Houseful</span>
-            </div>
-          </div>
-
-          <!-- Live Incremental Break-Even Justification -->
-          <div class="rounded-2xl bg-emerald-950/40 border border-emerald-400/30 p-4 space-y-2.5">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-300">
-                ⚡ Scale-Up Break-Even Check (Extra Spend vs. ₹1,000/day Baseline)
-              </span>
-              <span id="beExtraSpend" class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-200 text-[11px] font-extrabold">
-                +₹5,782 Extra (incl. GST)
-              </span>
-            </div>
-            <div id="beContent" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-[11px]"></div>
-          </div>
-        </div>
-
-        <!-- 660-Seat Auditorium Visual -->
-        <div class="glass-panel rounded-3xl p-5 sm:p-6 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h2 class="font-display text-lg font-extrabold text-white">Gurudakshina Auditorium (660 Seats) — Combined Fill</h2>
-              <p class="text-[11px] text-pink-200/75">Shows how all marketing channels together turn momentum into a packed house</p>
-            </div>
-            <span id="housefulBadge" class="text-[11px] px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-extrabold">
-              Target 600 Almost Hit!
+      <!-- LEFT 5 COLS (42%): Controls + Big KPIs + Break-Even + WhatsApp Copy -->
+      <div class="xl:col-span-5 glass-panel rounded-3xl p-5 flex flex-col justify-between gap-4">
+        
+        <!-- Slider -->
+        <div class="space-y-2.5">
+          <div class="flex items-end justify-between">
+            <label for="budgetSlider" class="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+              1. Meta Ads Daily Budget (Dec 19–23)
+            </label>
+            <span class="font-display text-3xl font-extrabold text-[#FFD600] leading-none">
+              ₹<span id="budgetVal">2,000</span><span class="text-sm font-semibold text-pink-200/80">/day</span>
             </span>
           </div>
-
-          <!-- Stage Graphic -->
-          <div class="mx-auto max-w-2xl rounded-b-3xl bg-gradient-to-b from-[#6E0630] to-[#3B061B] border border-amber-400/40 py-2.5 text-center shadow-lg">
-            <span class="font-display font-extrabold tracking-[0.22em] text-xs sm:text-sm text-[#FFD600]">
-              ★ STAGE — GURUDAKSHINA ★
-            </span>
-          </div>
-
-          <!-- Seat Grid Container -->
-          <div id="seatMap" class="flex flex-col items-center gap-1.5 overflow-x-auto py-2"></div>
-
-          <!-- Legend -->
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 pt-3 border-t border-white/10 text-[11px]">
-            <div class="flex items-center gap-1.5">
-              <span class="w-3 h-3 rounded-sm bg-[#FFD600] shrink-0"></span>
-              <span><strong>140</strong> Sold</span>
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="w-3 h-3 rounded-sm bg-[#10B981] shrink-0"></span>
-              <span><strong id="legMeta">0</strong> Meta Ads</span>
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="w-3 h-3 rounded-sm bg-[#3B82F6] shrink-0"></span>
-              <span><strong id="legOrg">0</strong> Organic/Team</span>
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="w-3 h-3 rounded-sm bg-[#EC4899] shrink-0"></span>
-              <span><strong id="legBms">0</strong> BMS 72-Hr</span>
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="w-3 h-3 rounded-sm bg-[#2D2230] border border-white/15 shrink-0"></span>
-              <span><strong id="legGap">0</strong> Empty</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right 4 Cols -->
-      <div class="xl:col-span-4 space-y-5">
-        <div class="glass-panel rounded-3xl p-5 space-y-3.5">
-          <h2 class="font-display text-base font-extrabold text-white">Channel Execution Roles (Dec 19–26)</h2>
-          <div class="space-y-2.5 text-xs">
-            <div class="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/25">
-              <strong class="text-emerald-300 block">1. Meta Paid Ads (Dec 19–23)</strong>
-              <p class="text-pink-100/80 mt-0.5 leading-relaxed">Drives ~8k–15k BookMyShow visits at ₹0.90–₹1.20/visit. Winning Cold reels (<code class="text-amber-300">AD01</code>, <code class="text-amber-300">AD05</code>) + Urgency Retargeting (<code class="text-amber-300">AD06</code>, <code class="text-amber-300">AD07</code>).</p>
-            </div>
-            <div class="p-3 rounded-xl bg-blue-950/40 border border-blue-500/25">
-              <strong class="text-blue-300 block">2. Organic &amp; Team Push (Dec 19–26)</strong>
-              <p class="text-pink-100/80 mt-0.5 leading-relaxed">Comic story reposts, Nashik college WhatsApp groups, offline posters, and Group-of-5 peer invites.</p>
-            </div>
-            <div class="p-3 rounded-xl bg-pink-950/40 border border-pink-500/25">
-              <strong class="text-pink-300 block">3. BookMyShow Takeover (Dec 24–26)</strong>
-              <p class="text-pink-100/80 mt-0.5 leading-relaxed">Final 72-hour platform push converts warm Nashik browsers we already reached over the past 13 days.</p>
-            </div>
+          <input id="budgetSlider" type="range" min="1000" max="3500" step="100" value="2000" />
+          <div class="flex justify-between text-xs text-pink-200/75 font-semibold">
+            <span>₹1,000</span>
+            <span>₹1,500</span>
+            <span class="text-[#FFD600]">₹2,000 Rec.</span>
+            <span>₹2,500</span>
+            <span>₹3,000</span>
+            <span>₹3,500</span>
           </div>
         </div>
 
-        <div class="glass-panel rounded-3xl p-5 space-y-3">
-          <span class="inline-block px-2.5 py-1 rounded-full bg-[#FFD600] text-[#180912] text-[10px] font-extrabold uppercase tracking-wider">
-            Instant Sign-Off
+        <!-- Execution Mode -->
+        <div class="space-y-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-pink-200/85 block">
+            2. Overall Execution Mode (All Channels)
           </span>
-          <h3 class="font-display text-base font-extrabold text-white">Copy Approved Budget to WhatsApp</h3>
-          <p class="text-[11px] text-pink-200/80">One tap copies the daily split, GST-inclusive recharge amount, and projected combined seat fill.</p>
-          <button type="button" id="copyBtn" class="w-full py-3 rounded-xl bg-[#FFD600] hover:bg-[#FFC107] text-[#180912] font-display font-extrabold text-sm transition cursor-pointer">
-            Copy Approval Summary ✓
-          </button>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-mode="conservative" class="mode-btn px-2 py-3 rounded-xl text-xs font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
+              Steady Pace
+            </button>
+            <button type="button" data-mode="realistic" class="mode-btn pill-active px-2 py-3 rounded-xl text-xs font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
+              Strong Push
+            </button>
+            <button type="button" data-mode="optimistic" class="mode-btn px-2 py-3 rounded-xl text-xs font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
+              Houseful Surge
+            </button>
+          </div>
+        </div>
+
+        <!-- 2x2 BIG KPI GRID -->
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl bg-black/35 border border-white/10 p-3.5">
+            <span class="text-xs uppercase text-amber-300 font-bold block">Recharge (incl. GST)</span>
+            <strong id="kpiRecharge" class="font-display text-2xl font-extrabold text-white block mt-0.5">₹11,310</strong>
+            <span id="kpiSplit" class="text-xs text-pink-200/80 block">₹1,300 Cold / ₹700 Warm</span>
+          </div>
+          <div class="rounded-2xl bg-black/35 border border-white/10 p-3.5">
+            <span class="text-xs uppercase text-[#FFD600] font-bold block">Projected Total Fill</span>
+            <strong id="kpiTotal" class="font-display text-2xl font-extrabold text-[#FFD600] block mt-0.5">585 / 660</strong>
+            <span id="kpiOcc" class="text-xs text-emerald-300 font-bold block">89% Hall Filled</span>
+          </div>
+          <div class="rounded-2xl bg-black/35 border border-white/10 p-3.5">
+            <span class="text-xs uppercase text-emerald-300 font-bold block">Meta Ads Lift</span>
+            <strong id="kpiMeta" class="font-display text-2xl font-extrabold text-emerald-400 block mt-0.5">+190 Seats</strong>
+            <span id="kpiLpv" class="text-xs text-pink-200/80 block">~9,350 new BMS visits</span>
+          </div>
+          <div class="rounded-2xl bg-black/35 border border-white/10 p-3.5">
+            <span class="text-xs uppercase text-blue-300 font-bold block">Organic + BMS 72h</span>
+            <strong id="kpiOther" class="font-display text-2xl font-extrabold text-blue-400 block mt-0.5">+255 Seats</strong>
+            <span class="text-xs text-pink-200/80 block">Comics, colleges, Dec 24–26</span>
+          </div>
+        </div>
+
+        <!-- Scale-Up Break-Even Box -->
+        <div class="rounded-2xl bg-emerald-950/45 border border-emerald-400/35 p-3.5 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-300">
+              Break-Even vs ₹1k/day
+            </span>
+            <span id="beExtraSpend" class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-200 text-xs font-extrabold">
+              +₹5,782 Extra
+            </span>
+          </div>
+          <div id="beContent" class="grid grid-cols-2 gap-2 text-xs"></div>
+        </div>
+
+        <!-- Instant Copy CTA -->
+        <button type="button" id="copyBtn" class="w-full py-3.5 rounded-2xl bg-[#FFD600] hover:bg-[#FFC107] text-[#180912] font-display font-extrabold text-sm lg:text-base transition cursor-pointer shadow-lg">
+          Copy Approved Summary for WhatsApp ✓
+        </button>
+      </div>
+
+      <!-- RIGHT 7 COLS (58%): FULL-SIZE 660-SEAT AUDITORIUM -->
+      <div class="xl:col-span-7 glass-panel rounded-3xl p-5 flex flex-col justify-between gap-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-display text-xl font-extrabold text-white">Gurudakshina Auditorium (660 Seats)</h2>
+            <p class="text-xs text-pink-200/80">22 rows × 30 seats (8 Left | 14 Center | 8 Right) • Combined All-Channel Fill</p>
+          </div>
+          <span id="housefulBadge" class="text-xs px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-extrabold">
+            Target 600 Almost Hit!
+          </span>
+        </div>
+
+        <!-- Stage Graphic -->
+        <div class="mx-auto w-full max-w-2xl rounded-b-3xl bg-gradient-to-b from-[#6E0630] to-[#3B061B] border border-amber-400/40 py-2 text-center shadow-lg">
+          <span class="font-display font-extrabold tracking-[0.25em] text-sm text-[#FFD600]">
+            ★ STAGE — GURUDAKSHINA ★
+          </span>
+        </div>
+
+        <!-- Seat Grid -->
+        <div id="seatMap" class="flex flex-col items-center gap-1.5 overflow-x-auto py-1 my-auto"></div>
+
+        <!-- Clear Presentation Legend -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 pt-3 border-t border-white/10 text-xs font-semibold">
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-4 rounded-sm bg-[#FFD600] shrink-0"></span>
+            <span><strong>140</strong> Sold</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-4 rounded-sm bg-[#10B981] shrink-0"></span>
+            <span><strong id="legMeta">0</strong> Meta Ads</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-4 rounded-sm bg-[#3B82F6] shrink-0"></span>
+            <span><strong id="legOrg">0</strong> Organic</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-4 rounded-sm bg-[#EC4899] shrink-0"></span>
+            <span><strong id="legBms">0</strong> BMS 72h</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-4 rounded-sm bg-[#2D2230] border border-white/20 shrink-0"></span>
+            <span><strong id="legGap">0</strong> Empty</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Bottom Charts Row -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <div class="lg:col-span-7 glass-panel rounded-3xl p-5 space-y-3">
-        <div>
-          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Live Trajectory (Dec 11–18)</span>
-          <h3 class="font-display text-base font-extrabold text-white">Daily Ad Spend vs. BookMyShow Visits</h3>
-        </div>
-        <div class="relative w-full h-56"><canvas id="dailyChart"></canvas></div>
+    <!-- BELOW THE FOLD: Supporting Charts & Channel Roles -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-2">
+      <div class="lg:col-span-5 glass-panel rounded-3xl p-5 space-y-3">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Live Trajectory (Dec 11–18)</span>
+        <h3 class="font-display text-lg font-extrabold text-white">Daily Ad Spend vs. BookMyShow Visits</h3>
+        <div class="relative w-full h-60"><canvas id="dailyChart"></canvas></div>
       </div>
 
-      <div class="lg:col-span-5 glass-panel rounded-3xl p-5 space-y-3">
-        <div>
-          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Creative Efficiency (Dec 17–19)</span>
-          <h3 class="font-display text-base font-extrabold text-white">Cost per BookMyShow Visit by Ad</h3>
+      <div class="lg:col-span-4 glass-panel rounded-3xl p-5 space-y-3">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Creative Efficiency (Dec 17–19)</span>
+        <h3 class="font-display text-lg font-extrabold text-white">Cost per BMS Visit by Ad</h3>
+        <div class="relative w-full h-60"><canvas id="adChart"></canvas></div>
+      </div>
+
+      <div class="lg:col-span-3 glass-panel rounded-3xl p-5 space-y-3">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Execution Split</span>
+        <h3 class="font-display text-lg font-extrabold text-white">Channel Roles</h3>
+        <div class="space-y-2.5 text-sm">
+          <div class="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/25">
+            <strong class="text-emerald-300 block">1. Meta Ads (Dec 19–23)</strong>
+            <span class="text-xs text-pink-100/80">Cold (<code class="text-amber-300">AD01, AD05</code>) + Urgency Retargeting (<code class="text-amber-300">AD06, AD07</code>).</span>
+          </div>
+          <div class="p-3 rounded-xl bg-blue-950/40 border border-blue-500/25">
+            <strong class="text-blue-300 block">2. Organic &amp; Team</strong>
+            <span class="text-xs text-pink-100/80">Comic reels, college WhatsApp groups &amp; Group-of-5 invites.</span>
+          </div>
+          <div class="p-3 rounded-xl bg-pink-950/40 border border-pink-500/25">
+            <strong class="text-pink-300 block">3. BMS 72h Takeover</strong>
+            <span class="text-xs text-pink-100/80">Converts warm Nashik browsers Dec 24–26.</span>
+          </div>
         </div>
-        <div class="relative w-full h-56"><canvas id="adChart"></canvas></div>
       </div>
     </section>
   </main>
@@ -365,14 +314,14 @@
       container.innerHTML = '';
       for (let r = 0; r < ROWS; r++) {
         const rowEl = document.createElement('div');
-        rowEl.className = 'flex items-center gap-2 sm:gap-3';
+        rowEl.className = 'flex items-center gap-2.5 sm:gap-4';
         const rLabel = document.createElement('span');
-        rLabel.className = 'w-5 text-[9px] text-pink-200/45 text-right font-mono';
+        rLabel.className = 'w-5 text-[10px] text-pink-200/50 text-right font-mono font-bold';
         rLabel.textContent = String.fromCharCode(65 + r);
         rowEl.appendChild(rLabel);
         [{ start: 0, count: LEFT_COUNT }, { start: LEFT_COUNT, count: CENTER_COUNT }, { start: LEFT_COUNT + CENTER_COUNT, count: RIGHT_COUNT }].forEach(blk => {
           const blkEl = document.createElement('div');
-          blkEl.className = 'flex items-center gap-0.5 sm:gap-1';
+          blkEl.className = 'flex items-center gap-1';
           for (let c = blk.start; c < blk.start + blk.count; c++) {
             const seat = document.createElement('div');
             seat.id = `s-${r}-${c}`;
@@ -390,20 +339,20 @@
       const badge = document.getElementById('beExtraSpend');
       const box = document.getElementById('beContent');
       if (extra <= 0) {
-        badge.textContent = 'Baseline Spend (₹0 Extra)';
-        box.innerHTML = `<div class="sm:col-span-2 lg:col-span-4 text-emerald-200/90 py-1">You are at the ₹1,000/day baseline. Slide budget up to see how few extra tickets pay for scaling.</div>`;
+        badge.textContent = 'Baseline (₹0 Extra)';
+        box.innerHTML = `<div class="col-span-2 text-emerald-200/90 py-1">Slide above ₹1,000/day to see exact break-even combos.</div>`;
         return;
       }
-      badge.textContent = `+₹${fmt(extra)} Extra (incl. GST)`;
+      badge.textContent = `+₹${fmt(extra)} Extra`;
       const goldGroups = Math.ceil(extra / 6999);
       const silverP1 = Math.ceil(extra / 999);
       const platP1 = Math.ceil(extra / 1999);
       const goldNeeded = Math.ceil(Math.max(0, extra - 4499) / 1499);
       box.innerHTML = `
-        <div class="rounded-xl bg-black/35 border border-emerald-500/20 p-2.5"><span class="text-emerald-300 font-bold block">Gold Group of 5</span><strong class="text-white text-sm">${goldGroups} × Pass</strong><span class="text-pink-200/65 block">₹${fmt(goldGroups * 6999)} gross</span></div>
-        <div class="rounded-xl bg-black/35 border border-emerald-500/20 p-2.5"><span class="text-emerald-300 font-bold block">Combo (Group + Solo)</span><strong class="text-white text-sm">1 SG5 + ${goldNeeded} Gold</strong><span class="text-pink-200/65 block">₹${fmt(4499 + goldNeeded * 1499)} gross</span></div>
-        <div class="rounded-xl bg-black/35 border border-emerald-500/20 p-2.5"><span class="text-emerald-300 font-bold block">Platinum Only</span><strong class="text-white text-sm">${platP1} × Tickets</strong><span class="text-pink-200/65 block">₹${fmt(platP1 * 1999)} gross</span></div>
-        <div class="rounded-xl bg-black/35 border border-emerald-500/20 p-2.5"><span class="text-emerald-300 font-bold block">Silver Phase 1 Only</span><strong class="text-white text-sm">${silverP1} × Tickets</strong><span class="text-pink-200/65 block">₹${fmt(silverP1 * 999)} gross</span></div>
+        <div class="rounded-xl bg-black/40 border border-emerald-500/20 px-3 py-2 flex justify-between items-center"><span class="text-emerald-300 font-bold">Gold Grp of 5</span><strong class="text-white">${goldGroups} × Pass</strong></div>
+        <div class="rounded-xl bg-black/40 border border-emerald-500/20 px-3 py-2 flex justify-between items-center"><span class="text-emerald-300 font-bold">SG5 + Gold</span><strong class="text-white">1 + ${goldNeeded} tix</strong></div>
+        <div class="rounded-xl bg-black/40 border border-emerald-500/20 px-3 py-2 flex justify-between items-center"><span class="text-emerald-300 font-bold">Platinum Only</span><strong class="text-white">${platP1} × tix</strong></div>
+        <div class="rounded-xl bg-black/40 border border-emerald-500/20 px-3 py-2 flex justify-between items-center"><span class="text-emerald-300 font-bold">Silver P1 Only</span><strong class="text-white">${silverP1} × tix</strong></div>
       `;
     }
 
@@ -421,7 +370,6 @@
       let orgSeats = m.organic;
       let bmsSeats = m.bms;
 
-      // Cap total at 660
       if (CONFIRMED_SOLD + metaSeats > TOTAL_SEATS) metaSeats = TOTAL_SEATS - CONFIRMED_SOLD;
       if (CONFIRMED_SOLD + metaSeats + orgSeats > TOTAL_SEATS) orgSeats = TOTAL_SEATS - CONFIRMED_SOLD - metaSeats;
       if (CONFIRMED_SOLD + metaSeats + orgSeats + bmsSeats > TOTAL_SEATS) bmsSeats = TOTAL_SEATS - CONFIRMED_SOLD - metaSeats - orgSeats;
@@ -445,9 +393,9 @@
       document.getElementById('legGap').textContent = fmt(gap);
 
       const badge = document.getElementById('housefulBadge');
-      if (totalFilled >= 660) { badge.textContent = '🎉 660 HOUSEFUL!'; }
-      else if (totalFilled >= 600) { badge.textContent = '🔥 600+ Target Achieved!'; }
-      else { badge.textContent = `${600 - totalFilled} short of 600 target`; }
+      if (totalFilled >= 660) badge.textContent = '🎉 660 HOUSEFUL!';
+      else if (totalFilled >= 600) badge.textContent = '🔥 600+ Target Achieved!';
+      else badge.textContent = `${600 - totalFilled} short of 600 target`;
 
       renderBreakEven(rechargeGst);
 
@@ -482,7 +430,7 @@
       navigator.clipboard.writeText(text);
       const btn = document.getElementById('copyBtn');
       btn.textContent = 'Copied Approval Summary ✓';
-      setTimeout(() => btn.textContent = 'Copy Approval Summary ✓', 2200);
+      setTimeout(() => btn.textContent = 'Copy Approved Summary for WhatsApp ✓', 2200);
     });
 
     new Chart(document.getElementById('dailyChart'), {
