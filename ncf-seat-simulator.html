@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCF 2026 • Gurudakshina 660-Seat Predictive Simulator | Padmasambhav Digital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #12060D;
+      color: #FFF7FA;
+      font-family: 'Inter', sans-serif;
+    }
+    .glass-panel {
+      background: linear-gradient(160deg, rgba(38, 12, 26, 0.96) 0%, rgba(24, 8, 17, 0.98) 100%);
+      border: 1px solid rgba(255, 214, 0, 0.18);
+      box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.65);
+    }
+    .hero-banner {
+      background:
+        radial-gradient(circle at 12% 15%, rgba(255, 214, 0, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 88% 20%, rgba(200, 16, 78, 0.32) 0%, transparent 42%),
+        linear-gradient(135deg, #4D0522 0%, #730833 50%, #2B0819 100%);
+      border: 1px solid rgba(255, 214, 0, 0.25);
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: #3B1829;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD600, #FFC107);
+      cursor: pointer;
+      border: 3px solid #180912;
+      box-shadow: 0 0 14px rgba(255, 214, 0, 0.55);
+    }
+    .seat {
+      width: 11px;
+      height: 10px;
+      border-radius: 3px 3px 1px 1px;
+      transition: background-color 0.22s ease, transform 0.18s ease, box-shadow 0.22s ease;
+    }
+    @media (min-width: 640px) {
+      .seat {
+        width: 13px;
+        height: 11px;
+      }
+    }
+    .seat-sold {
+      background-color: #FFD600;
+      box-shadow: 0 0 6px rgba(255, 214, 0, 0.45);
+    }
+    .seat-floor {
+      background-color: #10B981;
+      box-shadow: 0 0 5px rgba(16, 185, 129, 0.35);
+    }
+    .seat-upside {
+      background-color: #F59E0B;
+      opacity: 0.85;
+    }
+    .seat-empty {
+      background-color: #2D2230;
+    }
+    .pill-active {
+      background: #FFD600 !important;
+      color: #180912 !important;
+      border-color: #FFD600 !important;
+      font-weight: 800 !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased pb-16">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-[#12060D]/95 backdrop-blur-md border-b border-pink-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="px-2.5 py-1 rounded-lg bg-[#FFD600] text-[#180912] font-display font-extrabold text-xs tracking-tight">
+          NCF 2026
+        </div>
+        <div>
+          <h1 class="font-display font-extrabold text-sm sm:text-base text-white leading-tight">
+            Gurudakshina Auditorium (660 Seats) • Live Scaling Simulator
+          </h1>
+          <p class="text-[11px] text-pink-200/75">
+            Sat, 26 Dec 2026 • 5:00 PM • Nashik Comedy Fest × Padmasambhav Digital
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-rose-200 text-[11px] font-bold">
+          <span class="w-2 h-2 rounded-full bg-rose-400 animate-pulse"></span>
+          Wallet Remaining: ~₹216.61
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
+
+    <!-- Top Score Strip: Proposal vs. Live Actuals -->
+    <section class="hero-banner rounded-3xl p-5 sm:p-7 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full bg-[#FFD600] text-[#180912] text-[11px] font-extrabold uppercase tracking-wider">
+          Live Campaign Data (Dec 11–19)
+        </span>
+        <span class="text-xs text-amber-200 font-semibold">Target: 600 Tickets • Hall Capacity: 660 Seats</span>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Unique Nashik Reach</span>
+          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">1,96,079</strong>
+          <span class="text-[11px] text-emerald-300 block">2.37x Frequency</span>
+        </div>
+        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">BookMyShow LPVs</span>
+          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">9,859</strong>
+          <span class="text-[11px] text-emerald-300 block">₹0.69/visit (vs ₹8–₹15 est.)</span>
+        </div>
+        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Warm Retarget Pool</span>
+          <strong class="font-display text-xl sm:text-2xl font-extrabold text-white">~51,000</strong>
+          <span class="text-[11px] text-pink-200/80 block">16.6k hit • 33.8k ThruPlays</span>
+        </div>
+        <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+          <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold block">Confirmed Sold</span>
+          <strong class="font-display text-xl sm:text-2xl font-extrabold text-[#FFD600]">140 / 600</strong>
+          <span class="text-[11px] text-rose-200 block">460 tickets gap (7 days left)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Workspace: Controls + Auditorium Map + Tiers -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+
+      <!-- Left 8 Cols: Controls + 660-Seat Map -->
+      <div class="xl:col-span-8 space-y-5">
+
+        <!-- Control Bar -->
+        <div class="glass-panel rounded-3xl p-5 space-y-5">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+            <!-- Budget Slider -->
+            <div class="md:col-span-6 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <label for="budgetSlider" class="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                  Daily Budget (Dec 19–23)
+                </label>
+                <span class="font-display text-2xl font-extrabold text-[#FFD600]">
+                  ₹<span id="budgetVal">2,000</span><span class="text-xs font-semibold text-pink-200/80">/day</span>
+                </span>
+              </div>
+              <input id="budgetSlider" type="range" min="1000" max="3500" step="100" value="2000" />
+              <div class="flex justify-between text-[10px] text-pink-200/70 font-semibold">
+                <span>₹1,000</span>
+                <span>₹1,500</span>
+                <span>₹2,000 (Rec.)</span>
+                <span>₹2,500</span>
+                <span>₹3,000</span>
+                <span>₹3,500</span>
+              </div>
+            </div>
+
+            <!-- Scenario & Group Size Toggles -->
+            <div class="md:col-span-6 space-y-3">
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-pink-200/80 block mb-1.5">
+                  Conversion Rate Reality (LPV → Order)
+                </span>
+                <div class="grid grid-cols-3 gap-1.5">
+                  <button type="button" data-cvr="conservative" class="cvr-btn px-2 py-2 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
+                    Conservative (1.0%)
+                  </button>
+                  <button type="button" data-cvr="realistic" class="cvr-btn pill-active px-2 py-2 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
+                    Realistic (1.4%)
+                  </button>
+                  <button type="button" data-cvr="optimistic" class="cvr-btn px-2 py-2 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 hover:bg-white/10 transition cursor-pointer">
+                    Optimistic (1.9%)
+                  </button>
+                </div>
+              </div>
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-pink-200/80 block mb-1.5">
+                  Avg. Tickets per BookMyShow Order
+                </span>
+                <div class="grid grid-cols-3 gap-1.5">
+                  <button type="button" data-tix="1.5" class="tix-btn px-2 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
+                    1.5 tix / order
+                  </button>
+                  <button type="button" data-tix="1.8" class="tix-btn pill-active px-2 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
+                    1.8 tix / order
+                  </button>
+                  <button type="button" data-tix="2.0" class="tix-btn px-2 py-1.5 rounded-xl text-[11px] font-bold bg-white/5 border border-white/15 text-pink-100 transition cursor-pointer">
+                    2.0 tix / order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Live Math Output Chips -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 border-t border-white/10">
+            <div class="rounded-xl bg-black/30 p-3">
+              <span class="text-[10px] uppercase text-amber-300 font-bold block">Recharge Today (incl. GST)</span>
+              <strong id="kpiRecharge" class="font-display text-lg font-extrabold text-white">₹11,310</strong>
+              <span id="kpiSplit" class="text-[10px] text-pink-200/75 block">₹1,300 Cold / ₹700 Warm</span>
+            </div>
+            <div class="rounded-xl bg-black/30 p-3">
+              <span class="text-[10px] uppercase text-pink-200/80 font-bold block">Est. New BMS Visits</span>
+              <strong id="kpiLpv" class="font-display text-lg font-extrabold text-white">8,800 – 10,000</strong>
+              <span id="kpiCplpv" class="text-[10px] text-pink-200/75 block">~₹0.98–₹1.12/visit (saturation)</span>
+            </div>
+            <div class="rounded-xl bg-black/30 p-3">
+              <span class="text-[10px] uppercase text-emerald-300 font-bold block">Projected New Seats</span>
+              <strong id="kpiNewSeats" class="font-display text-lg font-extrabold text-emerald-400">222 – 280</strong>
+              <span class="text-[10px] text-pink-200/75 block">Conservative → Upside band</span>
+            </div>
+            <div class="rounded-xl bg-black/30 p-3">
+              <span class="text-[10px] uppercase text-[#FFD600] font-bold block">Projected Total Fill</span>
+              <strong id="kpiTotalSeats" class="font-display text-lg font-extrabold text-[#FFD600]">362 – 420 / 660</strong>
+              <span id="kpiOcc" class="text-[10px] text-pink-200/75 block">55% – 64% hall occupancy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 660-Seat Auditorium Visual -->
+        <div class="glass-panel rounded-3xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-display text-lg font-extrabold text-white">Gurudakshina Auditorium Live Seating Map</h2>
+              <p class="text-[11px] text-pink-200/75">22 rows × 30 seats (8 Left | 14 Center | 8 Right = 660 total seats)</p>
+            </div>
+            <span class="text-[11px] px-2.5 py-1 rounded-full bg-white/10 text-amber-200 font-bold">
+              Fills Front-Center → Back
+            </span>
+          </div>
+
+          <!-- Stage Graphic -->
+          <div class="mx-auto max-w-2xl rounded-b-3xl bg-gradient-to-b from-[#6E0630] to-[#3B061B] border border-amber-400/40 py-2.5 text-center shadow-lg">
+            <span class="font-display font-extrabold tracking-[0.22em] text-xs sm:text-sm text-[#FFD600]">
+              ★ STAGE — GURUDAKSHINA ★
+            </span>
+          </div>
+
+          <!-- Seat Grid Container -->
+          <div id="seatMap" class="flex flex-col items-center gap-1.5 overflow-x-auto py-2"></div>
+
+          <!-- Legend -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-3 border-t border-white/10 text-[11px]">
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded-sm bg-[#FFD600] shrink-0"></span>
+              <span><strong>140</strong> Confirmed Sold</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded-sm bg-[#10B981] shrink-0"></span>
+              <span><strong id="legFloor">0</strong> Conservative Floor</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded-sm bg-[#F59E0B] shrink-0"></span>
+              <span><strong id="legUpside">0</strong> Urgency Upside</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded-sm bg-[#2D2230] border border-white/15 shrink-0"></span>
+              <span><strong id="legGap">0</strong> Remaining Gap</span>
+            </div>
+          </div>
+          <p class="text-[11px] text-pink-200/70 leading-relaxed">
+            <strong>Honest Model Note:</strong> Paid Meta ads drive traffic and demand with diminishing returns accounted for as daily spend rises. Closing the final remaining gap depends on retargeting urgency (<code class="text-amber-300">AD06</code> + <code class="text-amber-300">AD07</code>), organic comic reels, offline push, and BookMyShow’s final 72-hour platform takeover (Dec 24–26).
+          </p>
+        </div>
+      </div>
+
+      <!-- Right 4 Cols: BookMyShow Live Ticket Tiers + Quick Action -->
+      <div class="xl:col-span-4 space-y-5">
+        <div class="glass-panel rounded-3xl p-5 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-base font-extrabold text-white">Live BookMyShow Ticket Tiers</h2>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-500/20 text-rose-300">Verified Dec 19</span>
+          </div>
+
+          <div class="space-y-2 text-xs">
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10">
+              <div><strong class="text-white block">Silver Phase 1</strong><span class="text-pink-200/70">₹999</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Fast Filling</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10">
+              <div><strong class="text-white block">Gold Phase 1</strong><span class="text-pink-200/70">₹1,499</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Fast Filling</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10">
+              <div><strong class="text-white block">Platinum Phase 1</strong><span class="text-pink-200/70">₹1,999</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Fast Filling</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10">
+              <div><strong class="text-white block">Diamond Early Bird</strong><span class="text-pink-200/70">₹2,299</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">Open</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-amber-400/25">
+              <div><strong class="text-[#FFD600] block">Silver Group of 5</strong><span class="text-pink-200/70">₹4,499 (₹899/head)</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Fast Filling</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-amber-400/25">
+              <div><strong class="text-[#FFD600] block">Gold Group of 5</strong><span class="text-pink-200/70">₹6,999 (₹1,399/head)</span></div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Fast Filling</span>
+            </div>
+            <div class="pt-2 border-t border-white/10 space-y-1.5 opacity-70">
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-black/30">
+                <span>Silver Early Bird (₹799)</span>
+                <span class="text-[10px] font-bold text-rose-400">Sold Out</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-black/30">
+                <span>Gold Early Bird (₹1,299)</span>
+                <span class="text-[10px] font-bold text-rose-400">Sold Out</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-black/30">
+                <span>Platinum Early Bird (₹1,799)</span>
+                <span class="text-[10px] font-bold text-rose-400">Sold Out</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- One-Tap WhatsApp Approval -->
+        <div class="glass-panel rounded-3xl p-5 space-y-3">
+          <span class="inline-block px-2.5 py-1 rounded-full bg-[#FFD600] text-[#180912] text-[10px] font-extrabold uppercase tracking-wider">
+            Instant Sign-Off
+          </span>
+          <h3 class="font-display text-base font-extrabold text-white">Copy Approved Budget to WhatsApp</h3>
+          <p class="text-[11px] text-pink-200/80">Copies your selected daily split, GST-inclusive recharge amount, and projected range cleanly for the NCF Marketing group.</p>
+          <button type="button" id="copyBtn" class="w-full py-3 rounded-xl bg-[#FFD600] hover:bg-[#FFC107] text-[#180912] font-display font-extrabold text-sm transition cursor-pointer">
+            Copy Approval Summary ✓
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Charts Row -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <div class="lg:col-span-7 glass-panel rounded-3xl p-5 space-y-3">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Live Trajectory (Dec 11–18)</span>
+          <h3 class="font-display text-base font-extrabold text-white">Daily Ad Spend vs. BookMyShow Visits</h3>
+        </div>
+        <div class="relative w-full h-60"><canvas id="dailyChart"></canvas></div>
+      </div>
+
+      <div class="lg:col-span-5 glass-panel rounded-3xl p-5 space-y-3">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Creative Efficiency (Dec 17–19)</span>
+          <h3 class="font-display text-base font-extrabold text-white">Cost per BookMyShow Visit by Ad</h3>
+        </div>
+        <div class="relative w-full h-60"><canvas id="adChart"></canvas></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Constants grounded in actual Dec 11–19 audit
+    const TOTAL_SEATS = 660;
+    const CONFIRMED_SOLD = 140;
+    const REMAINING_CREDIT = 216.61;
+
+    // 22 rows x 30 seats (8 Left | 14 Center | 8 Right)
+    const ROWS = 22;
+    const LEFT_COUNT = 8;
+    const CENTER_COUNT = 14;
+    const RIGHT_COUNT = 8;
+
+    let dailyBudget = 2000;
+    let cvrMode = 'realistic'; // conservative (1.0%), realistic (1.4%), optimistic (1.9%)
+    let tixPerOrder = 1.8;
+
+    const CVR_MAP = {
+      conservative: { low: 0.009, high: 0.011 },
+      realistic:    { low: 0.012, high: 0.015 },
+      optimistic:   { low: 0.016, high: 0.020 }
+    };
+
+    function fmt(n) { return Math.round(n).toLocaleString('en-IN'); }
+
+    // Pre-calculate fill priority order: Front-Center outward to sides & back
+    const seatOrder = [];
+    for (let r = 0; r < ROWS; r++) {
+      // Center block from middle out
+      const cMid = (CENTER_COUNT - 1) / 2;
+      const centerIndices = Array.from({ length: CENTER_COUNT }, (_, i) => LEFT_COUNT + i)
+        .sort((a, b) => Math.abs(a - LEFT_COUNT - cMid) - Math.abs(b - LEFT_COUNT - cMid));
+      centerIndices.forEach(c => seatOrder.push(`s-${r}-${c}`));
+
+      // Left & Right blocks inner aisle outward
+      for (let i = 0; i < LEFT_COUNT; i++) {
+        seatOrder.push(`s-${r}-${LEFT_COUNT - 1 - i}`);
+        seatOrder.push(`s-${r}-${LEFT_COUNT + CENTER_COUNT + i}`);
+      }
+    }
+
+    // Render 660 seat DOM elements once for instant 60fps updates
+    function buildSeatMap() {
+      const container = document.getElementById('seatMap');
+      container.innerHTML = '';
+      for (let r = 0; r < ROWS; r++) {
+        const rowEl = document.createElement('div');
+        rowEl.className = 'flex items-center gap-2 sm:gap-3';
+
+        const rLabel = document.createElement('span');
+        rLabel.className = 'w-5 text-[9px] text-pink-200/45 text-right font-mono';
+        rLabel.textContent = String.fromCharCode(65 + r);
+        rowEl.appendChild(rLabel);
+
+        const blocks = [
+          { start: 0, count: LEFT_COUNT },
+          { start: LEFT_COUNT, count: CENTER_COUNT },
+          { start: LEFT_COUNT + CENTER_COUNT, count: RIGHT_COUNT }
+        ];
+
+        blocks.forEach(blk => {
+          const blkEl = document.createElement('div');
+          blkEl.className = 'flex items-center gap-0.5 sm:gap-1';
+          for (let c = blk.start; c < blk.start + blk.count; c++) {
+            const seat = document.createElement('div');
+            seat.id = `s-${r}-${c}`;
+            seat.className = 'seat seat-empty';
+            blkEl.appendChild(seat);
+          }
+          rowEl.appendChild(blkEl);
+        });
+
+        container.appendChild(rowEl);
+      }
+    }
+
+    function updateSimulation() {
+      const cold = Math.round((dailyBudget * 0.65) / 50) * 50;
+      const warm = dailyBudget - cold;
+
+      // Remaining ~4.9 days (Sat afternoon Dec 19 – Wed Dec 23 23:59)
+      const preGstSpend = Math.round(dailyBudget * 4.9);
+      const shortfall = Math.max(0, preGstSpend - REMAINING_CREDIT);
+      const rechargeGst = Math.round(shortfall * 1.18);
+
+      // Diminishing returns: Cost/LPV inflates gradually inside finite Nashik +17km pool
+      const cplpvLow = dailyBudget <= 1200 ? 0.88 : dailyBudget <= 2200 ? 0.98 : 1.10;
+      const cplpvHigh = dailyBudget <= 1200 ? 1.02 : dailyBudget <= 2200 ? 1.12 : 1.28;
+
+      const lpvLow = Math.round(preGstSpend / cplpvHigh);
+      const lpvHigh = Math.round(preGstSpend / cplpvLow);
+
+      const cvr = CVR_MAP[cvrMode];
+      const floorNew = Math.round(lpvLow * cvr.low * tixPerOrder);
+      const upsideNew = Math.round(lpvHigh * cvr.high * tixPerOrder);
+
+      const cappedFloor = Math.min(TOTAL_SEATS - CONFIRMED_SOLD, floorNew);
+      const cappedUpsideTotal = Math.min(TOTAL_SEATS, CONFIRMED_SOLD + upsideNew);
+      const upsideExtra = Math.max(0, cappedUpsideTotal - (CONFIRMED_SOLD + cappedFloor));
+      const remainingGap = Math.max(0, TOTAL_SEATS - cappedUpsideTotal);
+
+      // Update KPI text
+      document.getElementById('budgetVal').textContent = fmt(dailyBudget);
+      document.getElementById('kpiRecharge').textContent = '₹' + fmt(rechargeGst);
+      document.getElementById('kpiSplit').textContent = `₹${fmt(cold)} Cold / ₹${fmt(warm)} Warm`;
+      document.getElementById('kpiLpv').textContent = `${fmt(lpvLow)} – ${fmt(lpvHigh)}`;
+      document.getElementById('kpiCplpv').textContent = `~₹${cplpvLow.toFixed(2)}–₹${cplpvHigh.toFixed(2)}/visit (est.)`;
+      document.getElementById('kpiNewSeats').textContent = `${fmt(cappedFloor)} – ${fmt(cappedFloor + upsideExtra)}`;
+      document.getElementById('kpiTotalSeats').textContent = `${fmt(CONFIRMED_SOLD + cappedFloor)} – ${fmt(cappedUpsideTotal)} / 660`;
+
+      const occLow = Math.round(((CONFIRMED_SOLD + cappedFloor) / TOTAL_SEATS) * 100);
+      const occHigh = Math.round((cappedUpsideTotal / TOTAL_SEATS) * 100);
+      document.getElementById('kpiOcc').textContent = `${occLow}% – ${occHigh}% hall occupancy`;
+
+      // Update legend counts
+      document.getElementById('legFloor').textContent = fmt(cappedFloor);
+      document.getElementById('legUpside').textContent = fmt(upsideExtra);
+      document.getElementById('legGap').textContent = fmt(remainingGap);
+
+      // Color seats
+      for (let i = 0; i < seatOrder.length; i++) {
+        const el = document.getElementById(seatOrder[i]);
+        if (!el) continue;
+        if (i < CONFIRMED_SOLD) {
+          el.className = 'seat seat-sold';
+        } else if (i < CONFIRMED_SOLD + cappedFloor) {
+          el.className = 'seat seat-floor';
+        } else if (i < cappedUpsideTotal) {
+          el.className = 'seat seat-upside';
+        } else {
+          el.className = 'seat seat-empty';
+        }
+      }
+    }
+
+    // Event listeners
+    document.getElementById('budgetSlider').addEventListener('input', e => {
+      dailyBudget = Number(e.target.value);
+      updateSimulation();
+    });
+
+    document.querySelectorAll('.cvr-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        cvrMode = btn.dataset.cvr;
+        document.querySelectorAll('.cvr-btn').forEach(b => b.classList.toggle('pill-active', b === btn));
+        updateSimulation();
+      });
+    });
+
+    document.querySelectorAll('.tix-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        tixPerOrder = Number(btn.dataset.tix);
+        document.querySelectorAll('.tix-btn').forEach(b => b.classList.toggle('pill-active', b === btn));
+        updateSimulation();
+      });
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', () => {
+      const cold = Math.round((dailyBudget * 0.65) / 50) * 50;
+      const warm = dailyBudget - cold;
+      const recharge = document.getElementById('kpiRecharge').textContent;
+      const totalFill = document.getElementById('kpiTotalSeats').textContent;
+      const text = [
+        `*NCF 2026 — Approved Final Push (Dec 19–23)*`,
+        `• Daily Budget: *₹${fmt(dailyBudget)}/day* (₹${fmt(cold)} Cold + ₹${fmt(warm)} Warm Retargeting)`,
+        `• Recharge Needed Today (incl. 18% GST): *${recharge}*`,
+        `• Projected Seat Fill (${cvrMode}, ${tixPerOrder} tix/order): *${totalFill}*`,
+        `• Active Ads: AD01, AD05 (Cold) + AD06 Pratyush & AD07 Shreya FOMO (Retargeting)`,
+        `_Prepared by Padmasambhav Digital_`
+      ].join('\n');
+      navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = 'Copied to Clipboard ✓';
+      setTimeout(() => btn.textContent = 'Copy Approval Summary ✓', 2200);
+    });
+
+    // Charts
+    new Chart(document.getElementById('dailyChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Dec 11', 'Dec 12', 'Dec 13', 'Dec 14', 'Dec 15', 'Dec 16', 'Dec 17', 'Dec 18'],
+        datasets: [
+          {
+            label: 'Spend (₹)',
+            data: [989.66, 440.31, 788.70, 662.76, 847.31, 924.93, 946.25, 981.23],
+            backgroundColor: '#C8104E',
+            borderRadius: 6,
+            yAxisID: 'y'
+          },
+          {
+            label: 'BookMyShow LPVs',
+            data: [2282, 1048, 1302, 956, 963, 1022, 1015, 1058],
+            type: 'line',
+            borderColor: '#FFD600',
+            backgroundColor: '#FFD600',
+            borderWidth: 2.5,
+            pointRadius: 4,
+            tension: 0.3,
+            yAxisID: 'y1'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { labels: { color: '#FFF7FA' } } },
+        scales: {
+          x: { ticks: { color: '#F9A8D4' }, grid: { display: false } },
+          y: { beginAtZero: true, position: 'left', ticks: { color: '#F9A8D4', callback: v => '₹' + v }, grid: { color: 'rgba(255,255,255,0.06)' } },
+          y1: { beginAtZero: true, position: 'right', ticks: { color: '#FFD600' }, grid: { drawOnChartArea: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('adChart'), {
+      type: 'bar',
+      data: {
+        labels: ['AD01 Pranav', 'AD05 Shreya', 'AD04 Mashup', 'AD02 Aditya', 'AD03 Carousel', 'AD06 Pratyush'],
+        datasets: [{
+          label: 'Cost per LPV (₹)',
+          data: [0.74, 0.86, 0.86, 0.87, 1.35, 1.74],
+          backgroundColor: ['#10B981', '#10B981', '#F59E0B', '#F59E0B', '#EF4444', '#C8104E'],
+          borderRadius: 6
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { beginAtZero: true, ticks: { color: '#F9A8D4', callback: v => '₹' + v }, grid: { color: 'rgba(255,255,255,0.06)' } },
+          y: { ticks: { color: '#FFF7FA' }, grid: { display: false } }
+        }
+      }
+    });
+
+    buildSeatMap();
+    updateSimulation();
+  </script>
+</body>
+</html>
