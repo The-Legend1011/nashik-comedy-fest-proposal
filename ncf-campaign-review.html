@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nashik Comedy Fest 2026 — Meta Ads Campaign Report</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(99, 102, 241, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.10), transparent 32%),
+        radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.08), transparent 40%),
+        #070a12;
+      color: #f1f5f9;
+      min-height: 100vh;
+    }
+    .glass-card {
+      background: rgba(15, 20, 34, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .proof-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(4, 6, 12, 0.90);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .proof-modal.open {
+      display: flex;
+    }
+    .proof-modal-box {
+      position: relative;
+      width: 100%;
+      max-width: 1120px;
+      background: #0d1220;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+    }
+    .proof-modal img {
+      width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #070a12;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500/30 selection:text-amber-200">
+  <div class="min-h-screen">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10 sm:space-y-14">
+
+      <!-- Header -->
+      <header class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="space-y-2.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/25">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            Campaign Completed • Verified Meta API Data
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+            Nashik Comedy Fest 2026
+          </h1>
+          <p class="text-sm sm:text-base text-slate-400">
+            Meta Ads Performance Report • <span class="text-slate-200 font-medium">Dec 11–25, 2026</span> • Pre-GST Spend: <span class="text-amber-300 font-semibold">₹14,103.99</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-left">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Avg. Cost / LPV</div>
+            <div class="text-xl font-bold text-emerald-400">₹0.81</div>
+          </div>
+          <div class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-left">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Link CTR</div>
+            <div class="text-xl font-bold text-indigo-400">2.30%</div>
+          </div>
+          <button
+            class="proof-btn group inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full text-xs font-semibold text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+            data-proof="proofs/overview-core.webp"
+            data-title="Campaign Overview — Meta Ads Manager (Dec 11–25)"
+          >
+            <span>Overview Proof</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Section 1: Core Campaign Highlights -->
+      <section class="space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Core Campaign Highlights</h2>
+          <span class="text-xs font-medium text-slate-400">Dec 11–25, 2026 • Verified Totals</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <!-- KPI 1: Unique Reach -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-sm font-medium text-slate-400">Unique Reach</span>
+                <span class="p-2 rounded-xl bg-indigo-500/10 text-indigo-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-3xl font-extrabold text-white tracking-tight">309,702</div>
+              <p class="mt-2 text-xs text-slate-400">Meta Accounts across Nashik +17km</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/core-campaign-highlights.webp"
+                data-title="Unique Reach — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI 2: Impressions -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-amber-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-sm font-medium text-slate-400">Impressions</span>
+                <span class="p-2 rounded-xl bg-amber-500/10 text-amber-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-3xl font-extrabold text-white tracking-tight">938,334</div>
+              <p class="mt-2 text-xs text-slate-400">3.03× avg frequency • ₹15.03 CPM</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/core-campaign-highlights.webp"
+                data-title="Impressions & CPM — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI 3: BookMyShow Visits (LPVs) -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-sm font-medium text-slate-400">BookMyShow Visits (LPVs)</span>
+                <span class="p-2 rounded-xl bg-emerald-500/10 text-emerald-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-3xl font-extrabold text-white tracking-tight">17,502</div>
+              <p class="mt-2 text-xs text-slate-400">₹0.81 avg Cost/LPV • 21,568 Link Clicks</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/core-campaign-highlights.webp"
+                data-title="BookMyShow Visits (LPVs) — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI 4: Total Post Engagement -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-violet-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-sm font-medium text-slate-400">Total Post Engagement</span>
+                <span class="p-2 rounded-xl bg-violet-500/10 text-violet-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg>
+                </span>
+              </div>
+              <div class="text-3xl font-extrabold text-white tracking-tight">250,991</div>
+              <p class="mt-2 text-xs text-slate-400">5,293 Shares • 3,634 Reactions • 159 Saves</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/core-campaign-highlights.webp"
+                data-title="Total Post Engagement — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Engagement Distribution -->
+      <section class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Engagement Distribution</h2>
+            <p class="text-xs sm:text-sm text-slate-400">How Nashik interacted with, watched, and shared festival creatives</p>
+          </div>
+          <span class="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-300 border border-amber-500/25">
+            🔥 5,293 Organic Shares
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Interaction Breakdown -->
+          <div class="glass-card rounded-2xl p-6 lg:col-span-5 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-semibold text-white">Interaction Breakdown</h3>
+              <p class="text-xs text-slate-400 mt-1">Total active social interactions: 9,110 (part of 250,991 Total Post Engagement)</p>
+
+              <div class="relative h-60 my-6">
+                <canvas id="interactionChart"></canvas>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <div class="flex items-center justify-between px-3 py-2 rounded-lg bg-white/5">
+                  <span class="flex items-center gap-2 text-slate-300"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Shares</span>
+                  <span class="font-semibold text-white">5,293</span>
+                </div>
+                <div class="flex items-center justify-between px-3 py-2 rounded-lg bg-white/5">
+                  <span class="flex items-center gap-2 text-slate-300"><span class="w-2.5 h-2.5 rounded-full bg-indigo-400"></span>Reactions</span>
+                  <span class="font-semibold text-white">3,634</span>
+                </div>
+                <div class="flex items-center justify-between px-3 py-2 rounded-lg bg-white/5">
+                  <span class="flex items-center gap-2 text-slate-300"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Saves</span>
+                  <span class="font-semibold text-white">159</span>
+                </div>
+                <div class="flex items-center justify-between px-3 py-2 rounded-lg bg-white/5">
+                  <span class="flex items-center gap-2 text-slate-300"><span class="w-2.5 h-2.5 rounded-full bg-violet-400"></span>Comments</span>
+                  <span class="font-semibold text-white">24</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/post-interactions.webp"
+                data-title="Post Interactions — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Video Attention Funnel + Callout -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="glass-card rounded-2xl p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-semibold text-white">Video Attention Funnel</h3>
+                <p class="text-xs text-slate-400 mt-1">Sustained viewer attention built strong recall ahead of show day</p>
+
+                <div class="mt-6 space-y-5">
+                  <div>
+                    <div class="flex justify-between text-sm mb-1.5">
+                      <span class="text-slate-300 font-medium">Video Plays</span>
+                      <span class="text-white font-bold">789,796</span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full rounded-full bg-gradient-to-r from-indigo-500 to-violet-500" style="width: 100%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm mb-1.5">
+                      <span class="text-slate-300 font-medium">3-Second Video Plays</span>
+                      <span class="text-amber-300 font-bold">220,312 <span class="text-xs font-normal text-slate-400">(27.9% of plays)</span></span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full rounded-full bg-gradient-to-r from-amber-500 to-orange-400" style="width: 27.9%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm mb-1.5">
+                      <span class="text-slate-300 font-medium">ThruPlays (15s+ / Full)</span>
+                      <span class="text-emerald-400 font-bold">51,442 <span class="text-xs font-normal text-slate-400">(6.5% of plays)</span></span>
+                    </div>
+                    <div class="h-3 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400" style="width: 6.5%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-sm">
+                  <span class="text-slate-400">Total Post Engagement (incl. video views & link clicks):</span>
+                  <span class="text-white font-bold">250,991</span>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-white/10">
+                <button
+                  class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                  data-proof="proofs/video-engagement.webp"
+                  data-title="Video Engagement & ThruPlays — Meta Ads Manager (Dec 11–25)"
+                >
+                  <span>View Proof</span>
+                  <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-2xl p-5 bg-amber-500/10 border border-amber-500/25">
+              <div class="flex items-start gap-3">
+                <span class="p-2 rounded-lg bg-amber-500/15 text-amber-300 mt-0.5">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                  </svg>
+                </span>
+                <div>
+                  <h4 class="text-sm font-semibold text-amber-300">Free Word-of-Mouth Amplification</h4>
+                  <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+                    With <strong>5,293 shares</strong> — outpacing reactions by nearly <strong>1.5×</strong> — festival creatives spread organically through Nashik friend groups, college circles, and WhatsApp chats, driving extra ticket discovery beyond paid clicks.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Demographics Distribution -->
+      <section class="space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Demographics Distribution</h2>
+          <p class="text-xs sm:text-sm text-slate-400">Reach, impressions, and Cost/LPV across gender and age brackets</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Gender Distribution -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-semibold text-white">Gender Split</h3>
+              <p class="text-xs text-slate-400 mt-1">Women clicked cheaper at ₹0.77/LPV vs. ₹0.83/LPV for men</p>
+              <div class="relative h-60 my-5">
+                <canvas id="genderChart"></canvas>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-xs text-left">
+                  <thead class="text-slate-400 border-b border-white/10">
+                    <tr>
+                      <th class="py-2 font-medium">Gender</th>
+                      <th class="py-2 font-medium text-right">Reach</th>
+                      <th class="py-2 font-medium text-right">LPVs</th>
+                      <th class="py-2 font-medium text-right">Cost/LPV</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-white/5 text-slate-200">
+                    <tr>
+                      <td class="py-2 font-medium">Male (64.1%)</td>
+                      <td class="py-2 text-right">198,179</td>
+                      <td class="py-2 text-right">10,910</td>
+                      <td class="py-2 text-right">₹0.83</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2 font-medium">Female (35.5%)</td>
+                      <td class="py-2 text-right">109,754</td>
+                      <td class="py-2 text-right">6,568</td>
+                      <td class="py-2 text-right text-emerald-400 font-semibold">₹0.77</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2 text-slate-400">Unknown (0.2%)</td>
+                      <td class="py-2 text-right text-slate-400">766</td>
+                      <td class="py-2 text-right text-slate-400">24</td>
+                      <td class="py-2 text-right text-slate-400">₹0.76</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <a
+                href="proofs/NCF-2026-Demographics-Distribution-report.xlsx"
+                download
+                class="group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all"
+              >
+                <span>Download Report (.xlsx)</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Age Distribution -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-semibold text-white">Age Distribution</h3>
+              <p class="text-xs text-slate-400 mt-1">18–24 drove 59.2% of all BookMyShow visits at ₹0.77/LPV</p>
+              <div class="relative h-60 my-5">
+                <canvas id="ageChart"></canvas>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-xs text-left">
+                  <thead class="text-slate-400 border-b border-white/10">
+                    <tr>
+                      <th class="py-2 font-medium">Age Group</th>
+                      <th class="py-2 font-medium text-right">Reach</th>
+                      <th class="py-2 font-medium text-right">LPVs</th>
+                      <th class="py-2 font-medium text-right">Cost/LPV</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-white/5 text-slate-200">
+                    <tr>
+                      <td class="py-2 font-medium">18–24</td>
+                      <td class="py-2 text-right">189,440</td>
+                      <td class="py-2 text-right">10,370</td>
+                      <td class="py-2 text-right text-emerald-400 font-semibold">₹0.77</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2 font-medium">25–34</td>
+                      <td class="py-2 text-right">100,457</td>
+                      <td class="py-2 text-right">6,173</td>
+                      <td class="py-2 text-right">₹0.86</td>
+                    </tr>
+                    <tr>
+                      <td class="py-2 font-medium">35–44 (35–38)</td>
+                      <td class="py-2 text-right">17,551</td>
+                      <td class="py-2 text-right">959</td>
+                      <td class="py-2 text-right">₹0.83</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <a
+                href="proofs/NCF-2026-Demographics-Distribution-report.xlsx"
+                download
+                class="group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all"
+              >
+                <span>Download Report (.xlsx)</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Efficiency Trend & Placement Split -->
+      <section class="space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Efficiency Trend & Placement Split</h2>
+          <p class="text-xs sm:text-sm text-slate-400">Daily Cost/LPV optimization curve and where budget was delivered</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Daily Cost/LPV Chart -->
+          <div class="glass-card rounded-2xl p-6 lg:col-span-7 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <h3 class="text-base font-semibold text-white">Daily Cost per LPV (Dec 11–25)</h3>
+                  <p class="text-xs text-slate-400 mt-0.5">Dropped from ₹1.22 (Dec 22) to ₹0.62–₹0.64 (Dec 24–25) after launching AD09</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/25">
+                  -49% Cost Drop
+                </span>
+              </div>
+              <div class="relative h-64">
+                <canvas id="trendChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Placement Split -->
+          <div class="glass-card rounded-2xl p-6 lg:col-span-5 flex flex-col justify-between">
+            <div>
+              <h3 class="text-base font-semibold text-white">Placement Spend Share</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Instagram Reels & Stories dominated delivery; ₹0 on Audience Network</p>
+              <div class="relative h-56 my-4">
+                <canvas id="placementChart"></canvas>
+              </div>
+              <div class="space-y-2 text-xs">
+                <div class="flex justify-between text-slate-300">
+                  <span>IG Reels (₹0.77/LPV)</span><span class="font-semibold text-white">76.8% • ₹10,825</span>
+                </div>
+                <div class="flex justify-between text-slate-300">
+                  <span>IG Feed (₹0.98/LPV)</span><span class="font-semibold text-white">18.9% • ₹2,661</span>
+                </div>
+                <div class="flex justify-between text-slate-300">
+                  <span>IG Stories (₹0.73/LPV)</span><span class="font-semibold text-white">2.0% • ₹285</span>
+                </div>
+                <div class="flex justify-between text-slate-300">
+                  <span>FB Reels & Feed / Other</span><span class="font-semibold text-white">2.3% • ₹333</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/placement-distribution.webp"
+                data-title="Placement Distribution — Meta Ads Manager (Dec 11–25)"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Top 3 Creative Performers -->
+      <section class="space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Top 3 Creative Performers</h2>
+          <p class="text-xs sm:text-sm text-slate-400">Each creative carried a distinct funnel role across the 15-day flight</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- AD01 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-500">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">AD01 • Volume Driver</span>
+                <span class="text-xs font-bold text-indigo-300">₹0.71 / LPV</span>
+              </div>
+              <h3 class="text-base font-bold text-white">Pranav Sharma Shoutout</h3>
+              <p class="text-xs text-slate-400 mt-1">Cold traffic reel • 57.4% of all campaign LPVs</p>
+
+              <div class="grid grid-cols-2 gap-3 mt-5 text-xs">
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">LPVs</div>
+                  <div class="text-lg font-bold text-white mt-0.5">10,049</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">ThruPlays</div>
+                  <div class="text-lg font-bold text-white mt-0.5">26,489</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Spend</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">₹7,100.39</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Reach</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">249,419</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/AD01-stats.webp"
+                data-title="AD01 (Pranav Sharma Shoutout) — Meta Ads Manager"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- AD05 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-violet-500">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-violet-500/15 text-violet-300 border border-violet-500/30">AD05 • Retention</span>
+                <span class="text-xs font-bold text-violet-300">₹0.13 / ThruPlay</span>
+              </div>
+              <h3 class="text-base font-bold text-white">Shreya Priyam Roy Solo</h3>
+              <p class="text-xs text-slate-400 mt-1">Lowest cost per ThruPlay & strong warm-pool builder</p>
+
+              <div class="grid grid-cols-2 gap-3 mt-5 text-xs">
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">LPVs</div>
+                  <div class="text-lg font-bold text-white mt-0.5">2,245</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">ThruPlays</div>
+                  <div class="text-lg font-bold text-white mt-0.5">15,157</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Spend</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">₹2,005.01</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Engagement</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">48,446</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/AD05-stats.webp"
+                data-title="AD05 (Shreya Priyam Roy Solo) — Meta Ads Manager"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- AD09 -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-500">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">AD09 • Best Efficiency</span>
+                <span class="text-xs font-bold text-emerald-400">₹0.57 / LPV</span>
+              </div>
+              <h3 class="text-base font-bold text-white">Pranit More Reveal Poster</h3>
+              <p class="text-xs text-slate-400 mt-1">Final 3 days (Dec 23–25) • #1 Cost/LPV of all 9 ads</p>
+
+              <div class="grid grid-cols-2 gap-3 mt-5 text-xs">
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">LPVs</div>
+                  <div class="text-lg font-bold text-white mt-0.5">1,870</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Link CTR</div>
+                  <div class="text-lg font-bold text-emerald-400 mt-0.5">2.83%</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Spend</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">₹1,060.33</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5">
+                  <div class="text-slate-400">Impressions</div>
+                  <div class="text-sm font-semibold text-slate-200 mt-0.5">79,320</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10">
+              <button
+                class="proof-btn group inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium text-amber-400 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 hover:border-amber-400/50 hover:text-amber-300 transition-all cursor-pointer"
+                data-proof="proofs/AD09-stats.webp"
+                data-title="AD09 (Pranit More Reveal Poster) — Meta Ads Manager"
+              >
+                <span>View Proof</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="text-center text-xs text-slate-500 pt-4 pb-8 border-t border-white/5">
+        Nashik Comedy Fest 2026 • Meta Ads Report (Dec 11–25, 2026) • All figures pre-GST INR • Screenshots load on demand
+      </footer>
+    </main>
+  </div>
+
+  <!-- Shared Zero-Initial-Load Proof Lightbox Modal -->
+  <div id="proofModal" class="proof-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="proof-modal-box">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span id="proofTitle" class="text-sm font-semibold text-slate-100 truncate">Verified Screenshot</span>
+        <div class="flex items-center gap-2 shrink-0">
+          <a
+            id="proofFullLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-medium text-amber-300 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 transition-colors"
+          >
+            Open Full Size
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </a>
+          <button
+            id="proofClose"
+            type="button"
+            aria-label="Close proof modal"
+            class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg leading-none flex items-center justify-center cursor-pointer transition-colors"
+          >×</button>
+        </div>
+      </div>
+
+      <a id="proofImgWrap" href="#" target="_blank" rel="noopener noreferrer" class="block">
+        <img id="proofImg" src="" alt="Meta Ads Manager Verified Screenshot" />
+      </a>
+      <p class="mt-2.5 text-center text-[11px] text-slate-400">Tap image or “Open Full Size” to pinch-zoom on mobile</p>
+    </div>
+  </div>
+
+  <script>
+    // Chart.js Defaults
+    Chart.defaults.color = '#94a3b8';
+    Chart.defaults.borderColor = 'rgba(255,255,255,0.06)';
+    Chart.defaults.font.family = "'Inter', sans-serif";
+
+    // 1. Interaction Breakdown Donut
+    new Chart(document.getElementById('interactionChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Shares', 'Reactions', 'Saves', 'Comments'],
+        datasets: [{
+          data: [5293, 3634, 159, 24],
+          backgroundColor: ['#fbbf24', '#818cf8', '#34d399', '#a78bfa'],
+          borderWidth: 0,
+          hoverOffset: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '72%',
+        plugins: { legend: { display: false } }
+      }
+    });
+
+    // 2. Gender Split Bar Chart
+    new Chart(document.getElementById('genderChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Male', 'Female', 'Unknown'],
+        datasets: [
+          {
+            label: 'Reach',
+            data: [198179, 109754, 766],
+            backgroundColor: ['#6366f1', '#ec4899', '#64748b'],
+            borderRadius: 8,
+            maxBarThickness: 48
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          y: { beginAtZero: true, ticks: { callback: v => (v / 1000) + 'k' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // 3. Age Distribution Bar Chart
+    new Chart(document.getElementById('ageChart'), {
+      type: 'bar',
+      data: {
+        labels: ['18–24', '25–34', '35–44 (35–38)'],
+        datasets: [
+          {
+            label: 'BookMyShow LPVs',
+            data: [10370, 6173, 959],
+            backgroundColor: ['#10b981', '#6366f1', '#f59e0b'],
+            borderRadius: 8,
+            maxBarThickness: 56
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          y: { beginAtZero: true, ticks: { callback: v => (v / 1000) + 'k' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // 4. Daily Cost/LPV Trend Line Chart
+    new Chart(document.getElementById('trendChart'), {
+      type: 'line',
+      data: {
+        labels: ['Dec 11','12','13','14','15','16','17','18','19','20','21','22','23','24','25'],
+        datasets: [{
+          label: 'Cost / LPV (₹)',
+          data: [0.43, 0.42, 0.61, 0.69, 0.88, 0.91, 0.93, 0.93, 1.09, 1.05, 1.15, 1.22, 0.84, 0.62, 0.64],
+          borderColor: '#fbbf24',
+          backgroundColor: 'rgba(251, 191, 36, 0.14)',
+          borderWidth: 2.5,
+          pointRadius: 3.5,
+          pointHoverRadius: 6,
+          pointBackgroundColor: '#fbbf24',
+          tension: 0.35,
+          fill: true
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: ctx => '₹' + ctx.parsed.y.toFixed(2) + ' / LPV' }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: { callback: v => '₹' + v.toFixed(2) }
+          },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // 5. Placement Split Doughnut
+    new Chart(document.getElementById('placementChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['IG Reels', 'IG Feed', 'IG Stories', 'FB Reels & Other'],
+        datasets: [{
+          data: [76.8, 18.9, 2.0, 2.3],
+          backgroundColor: ['#6366f1', '#fbbf24', '#10b981', '#64748b'],
+          borderWidth: 0,
+          hoverOffset: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '66%',
+        plugins: {
+          legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } }
+        }
+      }
+    });
+
+    // Shared On-Demand Proof Lightbox
+    const modal = document.getElementById('proofModal');
+    const proofImg = document.getElementById('proofImg');
+    const proofTitle = document.getElementById('proofTitle');
+    const proofFullLink = document.getElementById('proofFullLink');
+    const proofImgWrap = document.getElementById('proofImgWrap');
+    const closeBtn = document.getElementById('proofClose');
+
+    document.querySelectorAll('.proof-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const src = btn.dataset.proof;
+        proofTitle.textContent = btn.dataset.title || 'Verified Screenshot';
+        proofImg.src = src;
+        proofFullLink.href = src;
+        proofImgWrap.href = src;
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeProof() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      proofImg.src = '';
+    }
+
+    closeBtn.addEventListener('click', closeProof);
+    modal.addEventListener('click', e => {
+      if (e.target === modal) closeProof();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeProof();
+    });
+  </script>
+</body>
+</html>
